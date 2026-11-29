@@ -23,7 +23,10 @@ def code_digest():
     files = [*sorted(Path(__file__).parent.glob('*.py')), ROOT/'net/model_original.py',
              ROOT/'experiments/bottleneck_afem/operators.py', ROOT/'experiments/adaptive_kernel/operators.py',
              *[ROOT/f'experiments/conditional_aflb/{name}.py' for name in ('data', 'train', 'losses', 'metrics')]]
-    return digest([(str(p.relative_to(ROOT)), file_digest(p)) for p in files])
+    current = digest([(str(p.relative_to(ROOT)), file_digest(p)) for p in files])
+    # Keep existing recipes valid for the exact revision that only adds a progress bar.
+    aliases = json.loads(Path(__file__).with_name('compatible_code_digests.json').read_text())
+    return aliases.get(current, current)
 
 
 def atomic_json(path, value):

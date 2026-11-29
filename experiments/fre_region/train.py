@@ -1,14 +1,17 @@
 """Offline all-active-parameter L1 training; no task-conditioned inference."""
 import argparse
 from collections import Counter
+from contextlib import nullcontext
 import json
 import math
 from pathlib import Path
 import random
+import sys
 import time
 import numpy as np
 import torch
 from torch.utils.data import DataLoader, Sampler
+from tqdm import tqdm
 from experiments.conditional_aflb.data import RestorationDataset
 from experiments.conditional_aflb.train import train_epoch, validate as base_validate, rng_state, restore_rng
 from .model import AdaIR
@@ -155,14 +158,30 @@ def run(cfg, manifest, resume=False, until_epoch=None, device_name='cuda:0'):
             initial['delta_vs_official'] = {t: row['psnr']-source_metrics['tasks'][t]['psnr'] for t, row in initial['tasks'].items()}
         atomic_json(directory/'initial_validation.json', initial)
         print('Epoch-zero validation (not trained): '+json.dumps(initial), flush=True)
-    print(json.dumps(dict(arm=cfg['arm'], parameters=net.parameter_summary(), microbatches=len(loader),
+    parameters = net.parameter_summary()
+    if sys.stdout.isatty():
+        print(
+            f'\n  | Parameters         | Count\n'
+            f'--+--------------------+---------------\n'
+            f'  | Trainable params   | {parameters["trainable"]:>13,}\n'
+            f'  | Non-trainable params | {parameters["total"] - parameters["trainable"]:>11,}\n'
+            f'  | Total params       | {parameters["total"]:>13,}\n'
+            f'  | New trainable params | {parameters["new_trainable"]:>11,}',
+            flush=True,
+        )
+    print(json.dumps(dict(arm=cfg['arm'], parameters=parameters, microbatches=len(loader),
         updates_per_epoch=math.ceil(len(loader)/cfg['accumulate']), effective_batch=cfg['batch_size']*cfg['accumulate'],
         task_probability='20% each; sigma25 only', selection='Equal-five fixed holdout crop mean PSNR',
         rates={g['name']: g['lr'] for g in optimizer.param_groups}), ensure_ascii=False), flush=True)
     for epoch in range(start, end):
         sampler.epoch = epoch; began = time.monotonic()
         print(f'Fre-region {cfg["arm"]} epoch {epoch+1}/{cfg["epochs"]}', flush=True)
-        updates, losses = train_epoch(net, loader, optimizer, cfg, device, updates)
+        progress_bar = tqdm(
+            total=len(loader), desc=f'Epoch {epoch+1}/{cfg["epochs"]}',
+            dynamic_ncols=True, file=sys.stdout,
+        ) if sys.stdout.isatty() else nullcontext()
+        with progress_bar as progress:
+            updates, losses = train_epoch(net, loader, optimizer, cfg, device, updates, progress=progress)
         metrics = validate(net, val_loader, device)
         if source_metrics:
             metrics['delta_vs_official'] = {t: row['psnr']-source_metrics['tasks'][t]['psnr'] for t, row in metrics['tasks'].items()}

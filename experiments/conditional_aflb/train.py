@@ -31,7 +31,7 @@ def amp_context(device,precision):
     return torch.autocast('cuda',dtype=torch.bfloat16) if device.type=='cuda' and precision=='bf16-mixed' else nullcontext()
 
 
-def train_epoch(net,loader,optimizer,cfg,device,completed_updates):
+def train_epoch(net,loader,optimizer,cfg,device,completed_updates, *, progress=None):
     net.train();optimizer.zero_grad(set_to_none=True)
     batch_size,accumulate=cfg['batch_size'],cfg['accumulate']
     steps=math.ceil(len(loader.sampler)/(batch_size*accumulate))
@@ -54,7 +54,13 @@ def train_epoch(net,loader,optimizer,cfg,device,completed_updates):
             lr=learning_rate(cfg,completed_updates,steps)
             for group in optimizer.param_groups:group['lr']=lr*group.get('lr_scale',1.)
             optimizer.step();optimizer.zero_grad(set_to_none=True);completed_updates+=1
-        if (index+1)%100==0 or index+1==len(loader):
+        if progress is not None:
+            progress.set_postfix(
+                update=completed_updates, L1=f'{totals["pixel"]/seen:.6f}',
+                lr=f'{optimizer.param_groups[0]["lr"]:.3g}', refresh=False,
+            )
+            progress.update()
+        elif (index+1)%100==0 or index+1==len(loader):
             elapsed=time.monotonic()-started
             print(f'  batch {index+1}/{len(loader)}; update {completed_updates}; '
                   f'L1={totals["pixel"]/seen:.6f}; total={totals["total"]/seen:.6f}; '
