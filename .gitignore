@@ -164,7 +164,7 @@ cython_debug/
 /experiment_checkpoints/
 /experiment_logs/
 /experiment_results/
-
+/ckpt/
 # Local checkpoints and generated reports (keep source code and small manifests)
 /ckpt/*.ckpt
 /ckpt/*.pth
@@ -184,6 +184,7 @@ cython_debug/
 # Datasets and locally generated training/evaluation artifacts
 /data/
 /datasets/
+
 /data_reduced/
 /lightning_logs/
 /wandb/
