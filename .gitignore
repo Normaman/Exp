@@ -170,7 +170,11 @@ cython_debug/
 /ckpt/*.pth
 /experiment_visualizations/
 *.Zone.Identifier
-
+paper/
+figs/
+visualizations/
+*.pdf
+*.pt
 # Model weights and binary training artifacts (keep them out of Git/GitHub)
 *.ckpt
 *.pth
