@@ -1,0 +1,17 @@
+{
+  "repository": "https://github.com/c-yn/StarIR",
+  "commit": "fc5f3681f16e600a5777dcc284e2b7040fdb0caa",
+  "files": [
+    {
+      "url": "https://raw.githubusercontent.com/c-yn/StarIR/fc5f3681f16e600a5777dcc284e2b7040fdb0caa/All_in_One/net/model.py",
+      "file": "official_all_in_one_model.py",
+      "sha256": "d103404b7919ea3d16a505e90de23d498b102b5cbc892580fa8f135b5d03300a"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/c-yn/StarIR/fc5f3681f16e600a5777dcc284e2b7040fdb0caa/LICENSE",
+      "file": "LICENSE",
+      "sha256": "08cbcad1380e931658b8c79d8388c3dab4faeff2fa8d4d58d15b7dde30b64dd0"
+    }
+  ],
+  "note": "Reference and equivalence testing only; the current experiment adapts DFFN, not the full StarIR network."
+}

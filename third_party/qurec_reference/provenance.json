@@ -1,0 +1,25 @@
+{
+  "repository": "https://github.com/zhoushen1/QuReC",
+  "commit": "8498cfcf7140f6e345bbf064100a2540e9352c19",
+  "files": [
+    {
+      "source": "net/model.py",
+      "file": "official_model.py",
+      "sha256": "e15cb8c0cb33b5dbafe9c76ecaef2343fd8fc1ef6ad16deab3ce8987306ed18a"
+    },
+    {
+      "source": "train.py",
+      "file": "official_train.py",
+      "sha256": "42fb7b4d965515aaff3bfbea3bd82defe96e3fa36260563aea505577dc541336"
+    },
+    {
+      "source": "swattention_extension/qk_rpb_fw_kernel.cu",
+      "file": "official_local_qk.cu",
+      "sha256": "2221e9b639c2046603b1c48400407e74d455ac59871c8575883f7749917a2c4e"
+    }
+  ],
+  "paper": "ACM_MM_2026-QuReC.pdf",
+  "paper_sha256": "eab2d512664d1f82bf6747be4a499edf7b7e36bc02c2a3326fbf24fb65810d26",
+  "license_file_in_local_repository": null,
+  "note": "User-provided reference snapshot for local adaptation and verification; original repository is not modified. No credentials or compiled binaries copied."
+}

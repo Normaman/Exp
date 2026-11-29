@@ -1,0 +1,277 @@
+{
+  "summary": {
+    "official": {
+      "psnr": 31.346802686225608,
+      "ssim": 0.8892272605615503
+    },
+    "soft_tksa40": {
+      "psnr": 31.372849793789936,
+      "ssim": 0.8899277545073453
+    },
+    "source": {
+      "psnr": 31.377006992564333,
+      "ssim": 0.8902375005623874
+    },
+    "afem16": {
+      "psnr": 31.37760657078817,
+      "ssim": 0.8901214547017041
+    },
+    "afem26": {
+      "psnr": 31.37856174497037,
+      "ssim": 0.8900394518585766
+    },
+    "afem36": {
+      "psnr": 31.38088712413729,
+      "ssim": 0.8901094057980705
+    }
+  },
+  "cases": [
+    {
+      "image": "106024.jpg",
+      "selection": "largest_gain",
+      "path": "/home/ecust/project/AdaIR/visualizations/afem_denoise_audit/case_largest_gain.png",
+      "roi": {
+        "top": 240,
+        "left": 256,
+        "size": 80
+      },
+      "delta_psnr_afem26_vs_source": 0.01762330651018118
+    },
+    {
+      "image": "33039.jpg",
+      "selection": "median",
+      "path": "/home/ecust/project/AdaIR/visualizations/afem_denoise_audit/case_median.png",
+      "roi": {
+        "top": 96,
+        "left": 96,
+        "size": 80
+      },
+      "delta_psnr_afem26_vs_source": 0.0015872021725940044
+    },
+    {
+      "image": "196073.jpg",
+      "selection": "largest_drop",
+      "path": "/home/ecust/project/AdaIR/visualizations/afem_denoise_audit/case_largest_drop.png",
+      "roi": {
+        "top": 128,
+        "left": 176,
+        "size": 80
+      },
+      "delta_psnr_afem26_vs_source": -0.006578524729281554
+    }
+  ],
+  "source_runs": {
+    "official": "frequency_validation_suite/freq-expert-ablation1-ampfix/best_decoder_latent_frequency_test/evaluations/original_exact/official--denoise_bsd68_sigma25",
+    "soft_tksa40": "soft_tksa_epoch40_test_20261025/evaluations/cart_ablation_soft_tksa_soft/standard-full",
+    "source": "star_encoder_selected/star-transfer-selected-v1/evaluations/cart_ablation_star_encoder_transfer_l2_joint/l2_joint-best-epoch025-full-test",
+    "afem16": "bottleneck_afem/bottleneck-afem-v1/evaluations/cart_ablation_bottleneck_afem_rfem_afem/rfem_afem-last-epoch016-full-test",
+    "afem26": "bottleneck_afem_continue/bottleneck-afem-high-lr-20ep-v1/evaluations/cart_ablation_bottleneck_afem_rfem_afem/rfem_afem-best-cum026-plus010-full-test",
+    "afem36": "bottleneck_afem_continue/bottleneck-afem-high-lr-20ep-v1/evaluations/cart_ablation_bottleneck_afem_rfem_afem/rfem_afem-last-cum036-plus020-full-test"
+  },
+  "manifests": {
+    "official": {
+      "version": 1,
+      "variant": "original_exact",
+      "checkpoint_sha256": "e5b8ea892b68057f7d20265ac92585286362b0512c755fddd46681364d17dcf9",
+      "data_root": "/home/ecust/project/data/test",
+      "inventory_sha256": "235acf5da3373bec105daa081efdd7a1a7cb536d67f01e7bcce6e8aa68436ede",
+      "source_sha256": "7cdee403ec04551ce224dc50545dfb7f6ba7c93e3a38eb6db1235b6b95153e12",
+      "tasks": [
+        "denoise"
+      ],
+      "denoise_sigmas": [
+        25
+      ],
+      "seed": 0,
+      "max_images": 0,
+      "tile_size": 256,
+      "tile_overlap": 32,
+      "tile_tasks": [
+        "deblur"
+      ],
+      "tile_batch_size": 1,
+      "amp": false,
+      "cpu": false,
+      "save_images": true,
+      "crop_base": 16,
+      "rgb": true
+    },
+    "soft_tksa40": {
+      "version": 1,
+      "variant": "cart_ablation_soft_tksa_soft",
+      "checkpoint_sha256": "fe45910b124f4bdd6dfee21d28cdf0f52fd3a8297f4ab43bff824aeadfa2d775",
+      "data_root": "/home/ecust/project/data/test",
+      "inventory_sha256": "5430956c440d48e0b74fa3ba6ee9532b73ed8d1272bb320b0ffb720365149e62",
+      "source_sha256": "7cdee403ec04551ce224dc50545dfb7f6ba7c93e3a38eb6db1235b6b95153e12",
+      "tasks": [
+        "dehaze",
+        "denoise",
+        "derain",
+        "enhance"
+      ],
+      "denoise_sigmas": [
+        15,
+        25,
+        50
+      ],
+      "seed": 0,
+      "max_images": 0,
+      "tile_size": 256,
+      "tile_overlap": 32,
+      "tile_tasks": [
+        "deblur"
+      ],
+      "tile_batch_size": 1,
+      "amp": false,
+      "cpu": false,
+      "save_images": true,
+      "crop_base": 16,
+      "rgb": true,
+      "soft_tksa_source_sha256": "e51781e22ae704debf051e0f45075935fa8ba3e2ec933a38c8499e6bf64deae6"
+    },
+    "source": {
+      "version": 1,
+      "variant": "cart_ablation_star_encoder_transfer_l2_joint",
+      "checkpoint_sha256": "6fb4366b84b1c5761ebce280efad489fdd3d3f69b4fa39f178246c27ea7f26e5",
+      "data_root": "/home/ecust/project/data/test",
+      "inventory_sha256": "8d2ebd24f61b72903d333ec43c158382ee16bcbb5b06f78c186e9e1b5f1db0c7",
+      "source_sha256": "7cdee403ec04551ce224dc50545dfb7f6ba7c93e3a38eb6db1235b6b95153e12",
+      "tasks": [
+        "deblur",
+        "dehaze",
+        "denoise",
+        "derain",
+        "enhance"
+      ],
+      "denoise_sigmas": [
+        25
+      ],
+      "seed": 0,
+      "max_images": 0,
+      "tile_size": 256,
+      "tile_overlap": 32,
+      "tile_tasks": [
+        "deblur"
+      ],
+      "tile_batch_size": 1,
+      "amp": false,
+      "cpu": false,
+      "save_images": true,
+      "crop_base": 16,
+      "rgb": true,
+      "star_transfer_source_sha256": "c6357d5ded39adc95d187c725da05536bd0940c5ac0ca253daa26d1126014796"
+    },
+    "afem16": {
+      "version": 1,
+      "variant": "cart_ablation_bottleneck_afem_rfem_afem",
+      "checkpoint_sha256": "80448c5d1a74726b3c57b5a838a3f0a7dc10e0bd824d1ae16d0e12f47b6180e9",
+      "data_root": "/home/ecust/project/data/test",
+      "inventory_sha256": "8d2ebd24f61b72903d333ec43c158382ee16bcbb5b06f78c186e9e1b5f1db0c7",
+      "source_sha256": "7cdee403ec04551ce224dc50545dfb7f6ba7c93e3a38eb6db1235b6b95153e12",
+      "tasks": [
+        "deblur",
+        "dehaze",
+        "denoise",
+        "derain",
+        "enhance"
+      ],
+      "denoise_sigmas": [
+        25
+      ],
+      "seed": 0,
+      "max_images": 0,
+      "tile_size": 256,
+      "tile_overlap": 32,
+      "tile_tasks": [
+        "deblur"
+      ],
+      "tile_batch_size": 1,
+      "amp": false,
+      "cpu": false,
+      "save_images": true,
+      "crop_base": 16,
+      "rgb": true,
+      "bottleneck_afem_version": 1,
+      "bottleneck_afem_source_sha256": "20221c2a89f42b3a9a0664849f75abb83b2f4b6a2261ccde54b5141fe33edade",
+      "bottleneck_afem_arm": "rfem_afem",
+      "bottleneck_afem_rfem_depth": 2
+    },
+    "afem26": {
+      "version": 1,
+      "variant": "cart_ablation_bottleneck_afem_rfem_afem",
+      "checkpoint_sha256": "cd4ba1f2306a86b579a0cb2a186763364178ee5d917f9382fba242afcfbbaf26",
+      "data_root": "/home/ecust/project/data/test",
+      "inventory_sha256": "8d2ebd24f61b72903d333ec43c158382ee16bcbb5b06f78c186e9e1b5f1db0c7",
+      "source_sha256": "7cdee403ec04551ce224dc50545dfb7f6ba7c93e3a38eb6db1235b6b95153e12",
+      "tasks": [
+        "deblur",
+        "dehaze",
+        "denoise",
+        "derain",
+        "enhance"
+      ],
+      "denoise_sigmas": [
+        25
+      ],
+      "seed": 0,
+      "max_images": 0,
+      "tile_size": 256,
+      "tile_overlap": 32,
+      "tile_tasks": [
+        "deblur"
+      ],
+      "tile_batch_size": 1,
+      "amp": false,
+      "cpu": false,
+      "save_images": true,
+      "crop_base": 16,
+      "rgb": true,
+      "bottleneck_afem_continue_version": 1,
+      "continuation_source_sha256": "e7ec1fb240e103ff0f4447b15fee4ac7713f5b10aa8f79905d92b647db53eedf",
+      "continuation_start_epoch": 16
+    },
+    "afem36": {
+      "version": 1,
+      "variant": "cart_ablation_bottleneck_afem_rfem_afem",
+      "checkpoint_sha256": "c312a0422611cbb3fcf31384f89c470557aa0ddda14051ebcdbcb26768fe47be",
+      "data_root": "/home/ecust/project/data/test",
+      "inventory_sha256": "8d2ebd24f61b72903d333ec43c158382ee16bcbb5b06f78c186e9e1b5f1db0c7",
+      "source_sha256": "7cdee403ec04551ce224dc50545dfb7f6ba7c93e3a38eb6db1235b6b95153e12",
+      "tasks": [
+        "deblur",
+        "dehaze",
+        "denoise",
+        "derain",
+        "enhance"
+      ],
+      "denoise_sigmas": [
+        25
+      ],
+      "seed": 0,
+      "max_images": 0,
+      "tile_size": 256,
+      "tile_overlap": 32,
+      "tile_tasks": [
+        "deblur"
+      ],
+      "tile_batch_size": 1,
+      "amp": false,
+      "cpu": false,
+      "save_images": true,
+      "crop_base": 16,
+      "rgb": true,
+      "bottleneck_afem_continue_version": 1,
+      "continuation_source_sha256": "e7ec1fb240e103ff0f4447b15fee4ac7713f5b10aa8f79905d92b647db53eedf",
+      "continuation_start_epoch": 16
+    }
+  },
+  "notes": [
+    "No model inference or training; source results and PNGs untouched.",
+    "All 68 paired test images, seed0 sigma25, whole-image FP32 RGB, center crop multiple16.",
+    "Test-selected extremes illustrate behavior only; never use them for training or checkpoint selection.",
+    "ROI selected from GT gradient energy only, same region for all models; no enhancement.",
+    "CSV metrics use original float predictions. Error maps/region metrics use quantized saved PNGs.",
+    "Interventions use two training-side holdout crops: sensitivity evidence, not population/causal proof.",
+    "RFEM+AFEM vs Star25 includes additional all-backbone training; not an AFEM-only ablation."
+  ]
+}

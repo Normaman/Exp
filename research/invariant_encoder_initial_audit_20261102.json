@@ -1,0 +1,97 @@
+{
+  "date": "2026-11-02",
+  "device": "CPU",
+  "precision": "FP32",
+  "patch_size": 192,
+  "seed": 20261013,
+  "source": "dual-fre123-s25-v1-dual-40-seed20261013/last.ckpt",
+  "source_completed_epochs": 13,
+  "sample_selection": "One fixed validation crop per task, minimum SHA256(encoder-init:clean_id), current370-condition split",
+  "abandoned_spatial_value_replacement": [
+    {
+      "task": 1,
+      "source_psnr": 30.31786346435547,
+      "pure_initial_psnr": 18.75894546508789,
+      "oracle_psnr": 18.717947006225586,
+      "oracle_gain": -0.04099845886230469
+    },
+    {
+      "task": 3,
+      "source_psnr": 33.94651794433594,
+      "pure_initial_psnr": 21.34566307067871,
+      "oracle_psnr": 21.33608055114746,
+      "oracle_gain": -0.00958251953125
+    },
+    {
+      "task": 4,
+      "source_psnr": 40.63636779785156,
+      "pure_initial_psnr": 16.4744873046875,
+      "oracle_psnr": 16.458646774291992,
+      "oracle_gain": -0.015840530395507812
+    },
+    {
+      "task": 5,
+      "source_psnr": 30.18280029296875,
+      "pure_initial_psnr": 23.0103759765625,
+      "oracle_psnr": 22.999799728393555,
+      "oracle_gain": -0.010576248168945312
+    },
+    {
+      "task": 6,
+      "source_psnr": 28.234710693359375,
+      "pure_initial_psnr": 6.111941337585449,
+      "oracle_psnr": 6.121376037597656,
+      "oracle_gain": 0.009434700012207031
+    }
+  ],
+  "retained_native_channel_attention_with_qk_preprocessing": [
+    {
+      "task": 1,
+      "source_psnr": 30.31786346435547,
+      "native_psnr": 30.31503677368164,
+      "native_delta": -0.002826690673828125,
+      "oracle_psnr": 30.297794342041016,
+      "oracle_gain": -0.017242431640625
+    },
+    {
+      "task": 3,
+      "source_psnr": 33.94651794433594,
+      "native_psnr": 33.97990417480469,
+      "native_delta": 0.03338623046875,
+      "oracle_psnr": 33.980247497558594,
+      "oracle_gain": 0.00034332275390625
+    },
+    {
+      "task": 4,
+      "source_psnr": 40.63636779785156,
+      "native_psnr": 40.67298126220703,
+      "native_delta": 0.03661346435546875,
+      "oracle_psnr": 40.55059814453125,
+      "oracle_gain": -0.12238311767578125
+    },
+    {
+      "task": 5,
+      "source_psnr": 30.18280029296875,
+      "native_psnr": 30.169322967529297,
+      "native_delta": -0.013477325439453125,
+      "oracle_psnr": 30.17992401123047,
+      "oracle_gain": 0.010601043701171875
+    },
+    {
+      "task": 6,
+      "source_psnr": 28.234710693359375,
+      "native_psnr": 28.21775245666504,
+      "native_delta": -0.016958236694335938,
+      "oracle_psnr": 28.215808868408203,
+      "oracle_gain": -0.0019435882568359375
+    }
+  ],
+  "preprocessing_strength": 0.25,
+  "default_queue": [
+    "control",
+    "paired",
+    "match"
+  ],
+  "optional_group": "aligned",
+  "note": "Initialization/oracle diagnostics only. No optimizer or formal training. Does not establish trained performance, reliable references, or generalization. Auxiliary proxy not recommended as default because oracle gains are inconsistent."
+}

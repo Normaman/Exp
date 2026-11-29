@@ -1,0 +1,38 @@
+{
+  "cases": [
+    {
+      "image": "291000.jpg",
+      "selection": "lowest_test_psnr",
+      "path": "/home/ecust/project/AdaIR/visualizations/afem_denoise_audit_bad_cases/case_lowest_test_psnr.png",
+      "roi": {
+        "top": 96,
+        "left": 0,
+        "size": 80
+      },
+      "delta_psnr_afem26_vs_source": 0.0033239345474065374
+    },
+    {
+      "image": "175032.jpg",
+      "selection": "low_psnr_and_regression",
+      "path": "/home/ecust/project/AdaIR/visualizations/afem_denoise_audit_bad_cases/case_low_psnr_and_regression.png",
+      "roi": {
+        "top": 176,
+        "left": 48,
+        "size": 80
+      },
+      "delta_psnr_afem26_vs_source": -0.0015430773937836761
+    },
+    {
+      "image": "189080.jpg",
+      "selection": "second_largest_drop",
+      "path": "/home/ecust/project/AdaIR/visualizations/afem_denoise_audit_bad_cases/case_second_largest_drop.png",
+      "roi": {
+        "top": 224,
+        "left": 32,
+        "size": 80
+      },
+      "delta_psnr_afem26_vs_source": -0.006510259696838716
+    }
+  ],
+  "note": "Post-hoc illustrative test cases, not training/checkpoint selection. GT-only ROI; original arrays, no visual enhancement."
+}

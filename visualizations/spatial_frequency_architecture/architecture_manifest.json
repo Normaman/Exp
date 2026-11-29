@@ -1,0 +1,819 @@
+{
+  "stages": [
+    {
+      "diagram_arm": "joint",
+      "stage": "encoder_level1",
+      "index": 0,
+      "channels": 48,
+      "heads": 1,
+      "attention": "MDTA",
+      "gdfn_hidden": 127
+    },
+    {
+      "diagram_arm": "joint",
+      "stage": "encoder_level1",
+      "index": 1,
+      "channels": 48,
+      "heads": 1,
+      "attention": "MDTA",
+      "gdfn_hidden": 127
+    },
+    {
+      "diagram_arm": "joint",
+      "stage": "encoder_level1",
+      "index": 2,
+      "channels": 48,
+      "heads": 1,
+      "attention": "MDTA",
+      "gdfn_hidden": 127
+    },
+    {
+      "diagram_arm": "joint",
+      "stage": "encoder_level1",
+      "index": 3,
+      "channels": 48,
+      "heads": 1,
+      "attention": "MDTA",
+      "gdfn_hidden": 127
+    },
+    {
+      "diagram_arm": "joint",
+      "stage": "encoder_level2",
+      "index": 0,
+      "channels": 96,
+      "heads": 2,
+      "attention": "MDTA",
+      "gdfn_hidden": 255
+    },
+    {
+      "diagram_arm": "joint",
+      "stage": "encoder_level2",
+      "index": 1,
+      "channels": 96,
+      "heads": 2,
+      "attention": "MDTA",
+      "gdfn_hidden": 255
+    },
+    {
+      "diagram_arm": "joint",
+      "stage": "encoder_level2",
+      "index": 2,
+      "channels": 96,
+      "heads": 2,
+      "attention": "MDTA",
+      "gdfn_hidden": 255
+    },
+    {
+      "diagram_arm": "joint",
+      "stage": "encoder_level2",
+      "index": 3,
+      "channels": 96,
+      "heads": 2,
+      "attention": "MDTA",
+      "gdfn_hidden": 255
+    },
+    {
+      "diagram_arm": "joint",
+      "stage": "encoder_level2",
+      "index": 4,
+      "channels": 96,
+      "heads": 2,
+      "attention": "MDTA",
+      "gdfn_hidden": 255
+    },
+    {
+      "diagram_arm": "joint",
+      "stage": "encoder_level2",
+      "index": 5,
+      "channels": 96,
+      "heads": 2,
+      "attention": "MDTA",
+      "gdfn_hidden": 255
+    },
+    {
+      "diagram_arm": "joint",
+      "stage": "encoder_level3",
+      "index": 0,
+      "channels": 192,
+      "heads": 4,
+      "attention": "MDTA",
+      "gdfn_hidden": 510
+    },
+    {
+      "diagram_arm": "joint",
+      "stage": "encoder_level3",
+      "index": 1,
+      "channels": 192,
+      "heads": 4,
+      "attention": "MDTA",
+      "gdfn_hidden": 510
+    },
+    {
+      "diagram_arm": "joint",
+      "stage": "encoder_level3",
+      "index": 2,
+      "channels": 192,
+      "heads": 4,
+      "attention": "MDTA",
+      "gdfn_hidden": 510
+    },
+    {
+      "diagram_arm": "joint",
+      "stage": "encoder_level3",
+      "index": 3,
+      "channels": 192,
+      "heads": 4,
+      "attention": "MDTA",
+      "gdfn_hidden": 510
+    },
+    {
+      "diagram_arm": "joint",
+      "stage": "encoder_level3",
+      "index": 4,
+      "channels": 192,
+      "heads": 4,
+      "attention": "MDTA",
+      "gdfn_hidden": 510
+    },
+    {
+      "diagram_arm": "joint",
+      "stage": "encoder_level3",
+      "index": 5,
+      "channels": 192,
+      "heads": 4,
+      "attention": "MDTA",
+      "gdfn_hidden": 510
+    },
+    {
+      "diagram_arm": "joint",
+      "stage": "latent",
+      "index": 0,
+      "channels": 384,
+      "heads": 8,
+      "attention": "MDTA",
+      "gdfn_hidden": 1021
+    },
+    {
+      "diagram_arm": "joint",
+      "stage": "latent",
+      "index": 1,
+      "channels": 384,
+      "heads": 8,
+      "attention": "MDTA",
+      "gdfn_hidden": 1021
+    },
+    {
+      "diagram_arm": "joint",
+      "stage": "latent",
+      "index": 2,
+      "channels": 384,
+      "heads": 8,
+      "attention": "MDTA",
+      "gdfn_hidden": 1021
+    },
+    {
+      "diagram_arm": "joint",
+      "stage": "latent",
+      "index": 3,
+      "channels": 384,
+      "heads": 8,
+      "attention": "MDTA",
+      "gdfn_hidden": 1021
+    },
+    {
+      "diagram_arm": "joint",
+      "stage": "latent",
+      "index": 4,
+      "channels": 384,
+      "heads": 8,
+      "attention": "MDTA",
+      "gdfn_hidden": 1021
+    },
+    {
+      "diagram_arm": "joint",
+      "stage": "latent",
+      "index": 5,
+      "channels": 384,
+      "heads": 8,
+      "attention": "MDTA",
+      "gdfn_hidden": 1021
+    },
+    {
+      "diagram_arm": "joint",
+      "stage": "latent",
+      "index": 6,
+      "channels": 384,
+      "heads": 8,
+      "attention": "MDTA",
+      "gdfn_hidden": 1021
+    },
+    {
+      "diagram_arm": "joint",
+      "stage": "latent",
+      "index": 7,
+      "channels": 384,
+      "heads": 8,
+      "attention": "MDTA",
+      "gdfn_hidden": 1021
+    },
+    {
+      "diagram_arm": "joint",
+      "stage": "decoder_level3",
+      "index": 0,
+      "channels": 192,
+      "heads": 4,
+      "attention": "MDTA",
+      "gdfn_hidden": 510
+    },
+    {
+      "diagram_arm": "joint",
+      "stage": "decoder_level3",
+      "index": 1,
+      "channels": 192,
+      "heads": 4,
+      "attention": "MDTA",
+      "gdfn_hidden": 510
+    },
+    {
+      "diagram_arm": "joint",
+      "stage": "decoder_level3",
+      "index": 2,
+      "channels": 192,
+      "heads": 4,
+      "attention": "MDTA",
+      "gdfn_hidden": 510
+    },
+    {
+      "diagram_arm": "joint",
+      "stage": "decoder_level3",
+      "index": 3,
+      "channels": 192,
+      "heads": 4,
+      "attention": "MDTA",
+      "gdfn_hidden": 510
+    },
+    {
+      "diagram_arm": "joint",
+      "stage": "decoder_level3",
+      "index": 4,
+      "channels": 192,
+      "heads": 4,
+      "attention": "MDTA",
+      "gdfn_hidden": 510
+    },
+    {
+      "diagram_arm": "joint",
+      "stage": "decoder_level3",
+      "index": 5,
+      "channels": 192,
+      "heads": 4,
+      "attention": "MDTA",
+      "gdfn_hidden": 510
+    },
+    {
+      "diagram_arm": "joint",
+      "stage": "decoder_level2",
+      "index": 0,
+      "channels": 96,
+      "heads": 2,
+      "attention": "MDTA",
+      "gdfn_hidden": 255
+    },
+    {
+      "diagram_arm": "joint",
+      "stage": "decoder_level2",
+      "index": 1,
+      "channels": 96,
+      "heads": 2,
+      "attention": "MDTA",
+      "gdfn_hidden": 255
+    },
+    {
+      "diagram_arm": "joint",
+      "stage": "decoder_level2",
+      "index": 2,
+      "channels": 96,
+      "heads": 2,
+      "attention": "MDTA",
+      "gdfn_hidden": 255
+    },
+    {
+      "diagram_arm": "joint",
+      "stage": "decoder_level2",
+      "index": 3,
+      "channels": 96,
+      "heads": 2,
+      "attention": "MDTA",
+      "gdfn_hidden": 255
+    },
+    {
+      "diagram_arm": "joint",
+      "stage": "decoder_level2",
+      "index": 4,
+      "channels": 96,
+      "heads": 2,
+      "attention": "MDTA",
+      "gdfn_hidden": 255
+    },
+    {
+      "diagram_arm": "joint",
+      "stage": "decoder_level2",
+      "index": 5,
+      "channels": 96,
+      "heads": 2,
+      "attention": "MDTA",
+      "gdfn_hidden": 255
+    },
+    {
+      "diagram_arm": "joint",
+      "stage": "decoder_level1",
+      "index": 0,
+      "channels": 96,
+      "heads": 1,
+      "attention": "MDTA",
+      "gdfn_hidden": 255
+    },
+    {
+      "diagram_arm": "joint",
+      "stage": "decoder_level1",
+      "index": 1,
+      "channels": 96,
+      "heads": 1,
+      "attention": "MDTA",
+      "gdfn_hidden": 255
+    },
+    {
+      "diagram_arm": "joint",
+      "stage": "decoder_level1",
+      "index": 2,
+      "channels": 96,
+      "heads": 1,
+      "attention": "TKSA",
+      "gdfn_hidden": 255
+    },
+    {
+      "diagram_arm": "joint",
+      "stage": "decoder_level1",
+      "index": 3,
+      "channels": 96,
+      "heads": 1,
+      "attention": "MDTA",
+      "gdfn_hidden": 255
+    },
+    {
+      "diagram_arm": "joint",
+      "stage": "refinement",
+      "index": 0,
+      "channels": 96,
+      "heads": 1,
+      "attention": "MDTA",
+      "gdfn_hidden": 255
+    },
+    {
+      "diagram_arm": "joint",
+      "stage": "refinement",
+      "index": 1,
+      "channels": 96,
+      "heads": 1,
+      "attention": "MDTA",
+      "gdfn_hidden": 255
+    },
+    {
+      "diagram_arm": "joint",
+      "stage": "refinement",
+      "index": 2,
+      "channels": 96,
+      "heads": 1,
+      "attention": "MDTA",
+      "gdfn_hidden": 255
+    },
+    {
+      "diagram_arm": "joint",
+      "stage": "refinement",
+      "index": 3,
+      "channels": 96,
+      "heads": 1,
+      "attention": "MDTA",
+      "gdfn_hidden": 255
+    },
+    {
+      "diagram_arm": "dual",
+      "stage": "encoder_level1",
+      "index": 0,
+      "channels": 48,
+      "heads": 1,
+      "attention": "MDTA",
+      "gdfn_hidden": 127
+    },
+    {
+      "diagram_arm": "dual",
+      "stage": "encoder_level1",
+      "index": 1,
+      "channels": 48,
+      "heads": 1,
+      "attention": "MDTA",
+      "gdfn_hidden": 127
+    },
+    {
+      "diagram_arm": "dual",
+      "stage": "encoder_level1",
+      "index": 2,
+      "channels": 48,
+      "heads": 1,
+      "attention": "MDTA",
+      "gdfn_hidden": 127
+    },
+    {
+      "diagram_arm": "dual",
+      "stage": "encoder_level1",
+      "index": 3,
+      "channels": 48,
+      "heads": 1,
+      "attention": "MDTA",
+      "gdfn_hidden": 127
+    },
+    {
+      "diagram_arm": "dual",
+      "stage": "encoder_level2",
+      "index": 0,
+      "channels": 96,
+      "heads": 2,
+      "attention": "MDTA",
+      "gdfn_hidden": 255
+    },
+    {
+      "diagram_arm": "dual",
+      "stage": "encoder_level2",
+      "index": 1,
+      "channels": 96,
+      "heads": 2,
+      "attention": "MDTA",
+      "gdfn_hidden": 255
+    },
+    {
+      "diagram_arm": "dual",
+      "stage": "encoder_level2",
+      "index": 2,
+      "channels": 96,
+      "heads": 2,
+      "attention": "MDTA",
+      "gdfn_hidden": 255
+    },
+    {
+      "diagram_arm": "dual",
+      "stage": "encoder_level2",
+      "index": 3,
+      "channels": 96,
+      "heads": 2,
+      "attention": "MDTA",
+      "gdfn_hidden": 255
+    },
+    {
+      "diagram_arm": "dual",
+      "stage": "encoder_level2",
+      "index": 4,
+      "channels": 96,
+      "heads": 2,
+      "attention": "MDTA",
+      "gdfn_hidden": 255
+    },
+    {
+      "diagram_arm": "dual",
+      "stage": "encoder_level2",
+      "index": 5,
+      "channels": 96,
+      "heads": 2,
+      "attention": "MDTA",
+      "gdfn_hidden": 255
+    },
+    {
+      "diagram_arm": "dual",
+      "stage": "encoder_level3",
+      "index": 0,
+      "channels": 192,
+      "heads": 4,
+      "attention": "MDTA",
+      "gdfn_hidden": 510
+    },
+    {
+      "diagram_arm": "dual",
+      "stage": "encoder_level3",
+      "index": 1,
+      "channels": 192,
+      "heads": 4,
+      "attention": "MDTA",
+      "gdfn_hidden": 510
+    },
+    {
+      "diagram_arm": "dual",
+      "stage": "encoder_level3",
+      "index": 2,
+      "channels": 192,
+      "heads": 4,
+      "attention": "MDTA",
+      "gdfn_hidden": 510
+    },
+    {
+      "diagram_arm": "dual",
+      "stage": "encoder_level3",
+      "index": 3,
+      "channels": 192,
+      "heads": 4,
+      "attention": "MDTA",
+      "gdfn_hidden": 510
+    },
+    {
+      "diagram_arm": "dual",
+      "stage": "encoder_level3",
+      "index": 4,
+      "channels": 192,
+      "heads": 4,
+      "attention": "MDTA",
+      "gdfn_hidden": 510
+    },
+    {
+      "diagram_arm": "dual",
+      "stage": "encoder_level3",
+      "index": 5,
+      "channels": 192,
+      "heads": 4,
+      "attention": "MDTA",
+      "gdfn_hidden": 510
+    },
+    {
+      "diagram_arm": "dual",
+      "stage": "latent",
+      "index": 0,
+      "channels": 384,
+      "heads": 8,
+      "attention": "MDTA",
+      "gdfn_hidden": 1021
+    },
+    {
+      "diagram_arm": "dual",
+      "stage": "latent",
+      "index": 1,
+      "channels": 384,
+      "heads": 8,
+      "attention": "MDTA",
+      "gdfn_hidden": 1021
+    },
+    {
+      "diagram_arm": "dual",
+      "stage": "latent",
+      "index": 2,
+      "channels": 384,
+      "heads": 8,
+      "attention": "MDTA",
+      "gdfn_hidden": 1021
+    },
+    {
+      "diagram_arm": "dual",
+      "stage": "latent",
+      "index": 3,
+      "channels": 384,
+      "heads": 8,
+      "attention": "MDTA",
+      "gdfn_hidden": 1021
+    },
+    {
+      "diagram_arm": "dual",
+      "stage": "latent",
+      "index": 4,
+      "channels": 384,
+      "heads": 8,
+      "attention": "MDTA",
+      "gdfn_hidden": 1021
+    },
+    {
+      "diagram_arm": "dual",
+      "stage": "latent",
+      "index": 5,
+      "channels": 384,
+      "heads": 8,
+      "attention": "MDTA",
+      "gdfn_hidden": 1021
+    },
+    {
+      "diagram_arm": "dual",
+      "stage": "latent",
+      "index": 6,
+      "channels": 384,
+      "heads": 8,
+      "attention": "MDTA",
+      "gdfn_hidden": 1021
+    },
+    {
+      "diagram_arm": "dual",
+      "stage": "latent",
+      "index": 7,
+      "channels": 384,
+      "heads": 8,
+      "attention": "MDTA",
+      "gdfn_hidden": 1021
+    },
+    {
+      "diagram_arm": "dual",
+      "stage": "decoder_level3",
+      "index": 0,
+      "channels": 192,
+      "heads": 4,
+      "attention": "MDTA",
+      "gdfn_hidden": 510
+    },
+    {
+      "diagram_arm": "dual",
+      "stage": "decoder_level3",
+      "index": 1,
+      "channels": 192,
+      "heads": 4,
+      "attention": "MDTA",
+      "gdfn_hidden": 510
+    },
+    {
+      "diagram_arm": "dual",
+      "stage": "decoder_level3",
+      "index": 2,
+      "channels": 192,
+      "heads": 4,
+      "attention": "MDTA",
+      "gdfn_hidden": 510
+    },
+    {
+      "diagram_arm": "dual",
+      "stage": "decoder_level3",
+      "index": 3,
+      "channels": 192,
+      "heads": 4,
+      "attention": "MDTA",
+      "gdfn_hidden": 510
+    },
+    {
+      "diagram_arm": "dual",
+      "stage": "decoder_level3",
+      "index": 4,
+      "channels": 192,
+      "heads": 4,
+      "attention": "MDTA",
+      "gdfn_hidden": 510
+    },
+    {
+      "diagram_arm": "dual",
+      "stage": "decoder_level3",
+      "index": 5,
+      "channels": 192,
+      "heads": 4,
+      "attention": "MDTA",
+      "gdfn_hidden": 510
+    },
+    {
+      "diagram_arm": "dual",
+      "stage": "decoder_level2",
+      "index": 0,
+      "channels": 96,
+      "heads": 2,
+      "attention": "MDTA",
+      "gdfn_hidden": 255
+    },
+    {
+      "diagram_arm": "dual",
+      "stage": "decoder_level2",
+      "index": 1,
+      "channels": 96,
+      "heads": 2,
+      "attention": "MDTA",
+      "gdfn_hidden": 255
+    },
+    {
+      "diagram_arm": "dual",
+      "stage": "decoder_level2",
+      "index": 2,
+      "channels": 96,
+      "heads": 2,
+      "attention": "MDTA",
+      "gdfn_hidden": 255
+    },
+    {
+      "diagram_arm": "dual",
+      "stage": "decoder_level2",
+      "index": 3,
+      "channels": 96,
+      "heads": 2,
+      "attention": "MDTA",
+      "gdfn_hidden": 255
+    },
+    {
+      "diagram_arm": "dual",
+      "stage": "decoder_level2",
+      "index": 4,
+      "channels": 96,
+      "heads": 2,
+      "attention": "MDTA",
+      "gdfn_hidden": 255
+    },
+    {
+      "diagram_arm": "dual",
+      "stage": "decoder_level2",
+      "index": 5,
+      "channels": 96,
+      "heads": 2,
+      "attention": "MDTA",
+      "gdfn_hidden": 255
+    },
+    {
+      "diagram_arm": "dual",
+      "stage": "decoder_level1",
+      "index": 0,
+      "channels": 96,
+      "heads": 1,
+      "attention": "MDTA",
+      "gdfn_hidden": 255
+    },
+    {
+      "diagram_arm": "dual",
+      "stage": "decoder_level1",
+      "index": 1,
+      "channels": 96,
+      "heads": 1,
+      "attention": "MDTA",
+      "gdfn_hidden": 255
+    },
+    {
+      "diagram_arm": "dual",
+      "stage": "decoder_level1",
+      "index": 2,
+      "channels": 96,
+      "heads": 1,
+      "attention": "TKSA",
+      "gdfn_hidden": 255
+    },
+    {
+      "diagram_arm": "dual",
+      "stage": "decoder_level1",
+      "index": 3,
+      "channels": 96,
+      "heads": 1,
+      "attention": "MDTA",
+      "gdfn_hidden": 255
+    },
+    {
+      "diagram_arm": "dual",
+      "stage": "refinement",
+      "index": 0,
+      "channels": 96,
+      "heads": 1,
+      "attention": "MDTA",
+      "gdfn_hidden": 255
+    },
+    {
+      "diagram_arm": "dual",
+      "stage": "refinement",
+      "index": 1,
+      "channels": 96,
+      "heads": 1,
+      "attention": "MDTA",
+      "gdfn_hidden": 255
+    },
+    {
+      "diagram_arm": "dual",
+      "stage": "refinement",
+      "index": 2,
+      "channels": 96,
+      "heads": 1,
+      "attention": "MDTA",
+      "gdfn_hidden": 255
+    },
+    {
+      "diagram_arm": "dual",
+      "stage": "refinement",
+      "index": 3,
+      "channels": 96,
+      "heads": 1,
+      "attention": "MDTA",
+      "gdfn_hidden": 255
+    }
+  ],
+  "diagrams": [
+    "joint_u_full",
+    "dual_u_full",
+    "joint_fre1_detail",
+    "joint_fre2_detail",
+    "joint_fre3_detail",
+    "dual_fre1_detail",
+    "dual_fre2_detail",
+    "dual_fre3_detail",
+    "transformer_mdta_gdfn_detail",
+    "tksa_detail",
+    "pair_attention_detail",
+    "channel_cross_attention_detail",
+    "migration_and_inactive_modules"
+  ],
+  "source_files": {
+    "experiments/spatial_frequency/model.py": "8c5529113184ef9166eeb5da0e75bf01cb4d6b4589226e9144c531ce456a9a0a",
+    "experiments/spatial_frequency/operators.py": "6b84da0b871ed6e049c453f9cbd859ff3ceb68359582499ac8eef45592d2249e",
+    "experiments/soft_tksa/model.py": "b3c26f1aeb5be8c6c462925cbc2ece6bfff2225403a09a96e9dca06c8479bd2b",
+    "net/model_original.py": "0c3174ddce0c09fa9cf283f1c436a9e5e3075becfb863c727d3fff90e97a19c3",
+    "net/model_cart.py": "ea2d70b31bd46d8eeda0b87c90b461852cda8291ff6c9d556a76277eaca10310"
+  },
+  "scope": "joint and dual arms; trained single TKSA donor; not all-decoder TKSA experiment"
+}

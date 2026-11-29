@@ -1,0 +1,289 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="1120.32pt" height="1135.257031pt" viewBox="0 0 1120.32 1135.257031" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-11-01T10:36:12.506101</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.9, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 1135.257031 
+L 1120.32 1135.257031 
+L 1120.32 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 217.231866 142.534638 
+L 903.088134 142.534638 
+Q 910.522891 142.534638 910.522891 149.319645 
+L 910.522891 232.435992 
+Q 910.522891 239.221 903.088134 239.221 
+L 217.231866 239.221 
+Q 209.797109 239.221 209.797109 232.435992 
+L 209.797109 149.319645 
+Q 209.797109 142.534638 217.231866 142.534638 
+z
+" clip-path="url(#p788de8fbc1)" style="fill: #fff0ce; stroke: #61738a; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 263.699092 312.159834 
+L 856.620908 312.159834 
+Q 864.055664 312.159834 864.055664 318.944842 
+L 864.055664 393.579929 
+Q 864.055664 400.364937 856.620908 400.364937 
+L 263.699092 400.364937 
+Q 256.264336 400.364937 256.264336 393.579929 
+L 256.264336 318.944842 
+Q 256.264336 312.159834 263.699092 312.159834 
+z
+" clip-path="url(#p788de8fbc1)" style="fill: #fff0ce; stroke: #61738a; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 40.656403 490.266291 
+L 280.427294 490.266291 
+Q 287.86205 490.266291 287.86205 497.051299 
+L 287.86205 639.536464 
+Q 287.86205 646.321472 280.427294 646.321472 
+L 40.656403 646.321472 
+Q 33.221647 646.321472 33.221647 639.536464 
+L 33.221647 497.051299 
+Q 33.221647 490.266291 40.656403 490.266291 
+z
+" clip-path="url(#p788de8fbc1)" style="fill: #fff0ce; stroke: #61738a; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 305.519597 490.266291 
+L 545.290487 490.266291 
+Q 552.725244 490.266291 552.725244 497.051299 
+L 552.725244 639.536464 
+Q 552.725244 646.321472 545.290487 646.321472 
+L 305.519597 646.321472 
+Q 298.08484 646.321472 298.08484 639.536464 
+L 298.08484 497.051299 
+Q 298.08484 490.266291 305.519597 490.266291 
+z
+" clip-path="url(#p788de8fbc1)" style="fill: #fff0ce; stroke: #61738a; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 570.38279 490.266291 
+L 810.153681 490.266291 
+Q 817.588437 490.266291 817.588437 497.051299 
+L 817.588437 639.536464 
+Q 817.588437 646.321472 810.153681 646.321472 
+L 570.38279 646.321472 
+Q 562.948034 646.321472 562.948034 639.536464 
+L 562.948034 497.051299 
+Q 562.948034 490.266291 570.38279 490.266291 
+z
+" clip-path="url(#p788de8fbc1)" style="fill: #fff0ce; stroke: #61738a; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 835.245983 490.266291 
+L 1075.016874 490.266291 
+Q 1082.45163 490.266291 1082.45163 497.051299 
+L 1082.45163 639.536464 
+Q 1082.45163 646.321472 1075.016874 646.321472 
+L 835.245983 646.321472 
+Q 827.811227 646.321472 827.811227 639.536464 
+L 827.811227 497.051299 
+Q 827.811227 490.266291 835.245983 490.266291 
+z
+" clip-path="url(#p788de8fbc1)" style="fill: #fff0ce; stroke: #61738a; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 254.405647 736.222827 
+L 865.914353 736.222827 
+Q 873.349109 736.222827 873.349109 743.007834 
+L 873.349109 834.605441 
+Q 873.349109 841.390449 865.914353 841.390449 
+L 254.405647 841.390449 
+Q 246.970891 841.390449 246.970891 834.605441 
+L 246.970891 743.007834 
+Q 246.970891 736.222827 254.405647 736.222827 
+z
+" clip-path="url(#p788de8fbc1)" style="fill: #fff0ce; stroke: #61738a; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 254.405647 922.810543 
+L 865.914353 922.810543 
+Q 873.349109 922.810543 873.349109 929.595551 
+L 873.349109 1029.674417 
+Q 873.349109 1036.459425 865.914353 1036.459425 
+L 254.405647 1036.459425 
+Q 246.970891 1036.459425 246.970891 1029.674417 
+L 246.970891 929.595551 
+Q 246.970891 922.810543 254.405647 922.810543 
+z
+" clip-path="url(#p788de8fbc1)" style="fill: #e7f5ed; stroke: #61738a; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 560.16 239.523414 
+Q 560.16 275.689362 560.16 310.681375 
+" clip-path="url(#p788de8fbc1)" style="fill: none; stroke: #445872; stroke-width: 1.05; stroke-linecap: round"/>
+    <path d="M 561.96 307.081375 
+L 560.16 310.681375 
+L 558.36 307.081375 
+z
+" clip-path="url(#p788de8fbc1)" style="fill: #445872; stroke: #445872; stroke-width: 1.05; stroke-linecap: round"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 558.211788 399.123509 
+Q 360.349209 445.316014 163.629826 491.241632 
+" clip-path="url(#p788de8fbc1)" style="fill: none; stroke: #445872; stroke-width: 1.05; stroke-linecap: round"/>
+    <path d="M 167.544778 492.176058 
+L 163.629826 491.241632 
+L 166.726338 488.670326 
+z
+" clip-path="url(#p788de8fbc1)" style="fill: #445872; stroke: #445872; stroke-width: 1.05; stroke-linecap: round"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 558.517098 399.806102 
+Q 492.783677 445.314813 428.015451 490.155299 
+" clip-path="url(#p788de8fbc1)" style="fill: none; stroke: #445872; stroke-width: 1.05; stroke-linecap: round"/>
+    <path d="M 431.999915 489.58605 
+L 428.015451 490.155299 
+L 429.95073 486.626178 
+z
+" clip-path="url(#p788de8fbc1)" style="fill: #445872; stroke: #445872; stroke-width: 1.05; stroke-linecap: round"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 561.783971 399.83315 
+Q 625.21249 445.314446 687.686986 490.111663 
+" clip-path="url(#p788de8fbc1)" style="fill: none; stroke: #445872; stroke-width: 1.05; stroke-linecap: round"/>
+    <path d="M 685.810275 486.551051 
+L 687.686986 490.111663 
+L 683.71247 489.476664 
+z
+" clip-path="url(#p788de8fbc1)" style="fill: #445872; stroke: #445872; stroke-width: 1.05; stroke-linecap: round"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 562.103638 399.12778 
+Q 757.644499 445.315327 952.042864 491.233011 
+" clip-path="url(#p788de8fbc1)" style="fill: none; stroke: #445872; stroke-width: 1.05; stroke-linecap: round"/>
+    <path d="M 948.953055 488.653654 
+L 952.042864 491.233011 
+L 948.125493 492.157244 
+z
+" clip-path="url(#p788de8fbc1)" style="fill: #445872; stroke: #445872; stroke-width: 1.05; stroke-linecap: round"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 162.49006 645.080045 
+Q 360.352639 691.27255 557.072023 737.198167 
+" clip-path="url(#p788de8fbc1)" style="fill: none; stroke: #445872; stroke-width: 1.05; stroke-linecap: round"/>
+    <path d="M 553.97551 734.626862 
+L 557.072023 737.198167 
+L 553.157071 738.132594 
+z
+" clip-path="url(#p788de8fbc1)" style="fill: #445872; stroke: #445872; stroke-width: 1.05; stroke-linecap: round"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 427.047944 645.762638 
+Q 492.781365 691.271349 557.549592 736.111835 
+" clip-path="url(#p788de8fbc1)" style="fill: none; stroke: #445872; stroke-width: 1.05; stroke-linecap: round"/>
+    <path d="M 555.614312 732.582714 
+L 557.549592 736.111835 
+L 553.565127 735.542585 
+z
+" clip-path="url(#p788de8fbc1)" style="fill: #445872; stroke: #445872; stroke-width: 1.05; stroke-linecap: round"/>
+   </g>
+   <g id="patch_17">
+    <path d="M 688.644265 645.789685 
+Q 625.215746 691.270982 562.74125 736.068198 
+" clip-path="url(#p788de8fbc1)" style="fill: none; stroke: #445872; stroke-width: 1.05; stroke-linecap: round"/>
+    <path d="M 566.715765 735.4332 
+L 562.74125 736.068198 
+L 564.61796 732.507587 
+z
+" clip-path="url(#p788de8fbc1)" style="fill: #445872; stroke: #445872; stroke-width: 1.05; stroke-linecap: round"/>
+   </g>
+   <g id="patch_18">
+    <path d="M 953.18779 645.084316 
+Q 757.646929 691.271862 563.248565 737.189547 
+" clip-path="url(#p788de8fbc1)" style="fill: none; stroke: #445872; stroke-width: 1.05; stroke-linecap: round"/>
+    <path d="M 567.165936 738.11378 
+L 563.248565 737.189547 
+L 566.338374 734.61019 
+z
+" clip-path="url(#p788de8fbc1)" style="fill: #445872; stroke: #445872; stroke-width: 1.05; stroke-linecap: round"/>
+   </g>
+   <g id="patch_19">
+    <path d="M 560.16 841.694933 
+Q 560.16 882.10135 560.16 921.33383 
+" clip-path="url(#p788de8fbc1)" style="fill: none; stroke: #445872; stroke-width: 1.05; stroke-linecap: round"/>
+    <path d="M 561.96 917.73383 
+L 560.16 921.33383 
+L 558.36 917.73383 
+z
+" clip-path="url(#p788de8fbc1)" style="fill: #445872; stroke: #445872; stroke-width: 1.05; stroke-linecap: round"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 9px; font-family: 'WenQuanYi Zen Hei'; fill: #243349" transform="translate(458.428359 188.500553)">LN1后的输入 → Conv1×1 96→288 → DWConv3×3</text>
+    <text style="font-size: 9px; font-family: 'WenQuanYi Zen Hei'; fill: #243349" transform="translate(478.460391 199.107897)">拆分Q/K/V，分头；Q、K沿空间维归一化</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 9px; font-family: 'WenQuanYi Zen Hei'; fill: #243349" transform="translate(490.1175 354.642948)">通道关系 logits=temperature×QK^T</text>
+    <text style="font-size: 9px; font-family: 'WenQuanYi Zen Hei'; fill: #243349" transform="translate(537.134063 363.893542)">[B,1,96,96]</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 8px; font-family: 'WenQuanYi Zen Hei'; fill: #243349" transform="translate(144.466849 557.193757)">比例 1/2</text>
+    <text style="font-size: 8px; font-family: 'WenQuanYi Zen Hei'; fill: #243349" transform="translate(140.232474 566.332757)">每行Top-48</text>
+    <text style="font-size: 8px; font-family: 'WenQuanYi Zen Hei'; fill: #243349" transform="translate(136.631224 575.770507)">丢弃位置=-inf</text>
+    <text style="font-size: 8px; font-family: 'WenQuanYi Zen Hei'; fill: #243349" transform="translate(134.239974 584.635257)">Softmax归一化</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 8px; font-family: 'WenQuanYi Zen Hei'; fill: #243349" transform="translate(409.330042 557.193757)">比例 2/3</text>
+    <text style="font-size: 8px; font-family: 'WenQuanYi Zen Hei'; fill: #243349" transform="translate(405.095667 566.332757)">每行Top-64</text>
+    <text style="font-size: 8px; font-family: 'WenQuanYi Zen Hei'; fill: #243349" transform="translate(401.494417 575.770507)">丢弃位置=-inf</text>
+    <text style="font-size: 8px; font-family: 'WenQuanYi Zen Hei'; fill: #243349" transform="translate(399.103167 584.635257)">Softmax归一化</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 8px; font-family: 'WenQuanYi Zen Hei'; fill: #243349" transform="translate(674.193235 557.193757)">比例 3/4</text>
+    <text style="font-size: 8px; font-family: 'WenQuanYi Zen Hei'; fill: #243349" transform="translate(669.95886 566.332757)">每行Top-72</text>
+    <text style="font-size: 8px; font-family: 'WenQuanYi Zen Hei'; fill: #243349" transform="translate(666.35761 575.770507)">丢弃位置=-inf</text>
+    <text style="font-size: 8px; font-family: 'WenQuanYi Zen Hei'; fill: #243349" transform="translate(663.96636 584.635257)">Softmax归一化</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 8px; font-family: 'WenQuanYi Zen Hei'; fill: #243349" transform="translate(939.056429 557.193757)">比例 4/5</text>
+    <text style="font-size: 8px; font-family: 'WenQuanYi Zen Hei'; fill: #243349" transform="translate(934.822054 566.332757)">每行Top-76</text>
+    <text style="font-size: 8px; font-family: 'WenQuanYi Zen Hei'; fill: #243349" transform="translate(931.220804 575.770507)">丢弃位置=-inf</text>
+    <text style="font-size: 8px; font-family: 'WenQuanYi Zen Hei'; fill: #243349" transform="translate(928.829554 584.635257)">Softmax归一化</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 8px; font-family: 'WenQuanYi Zen Hei'; fill: #243349" transform="translate(495.575625 782.028638)">4个可学习 mixture_logits → Softmax</text>
+    <text style="font-size: 8px; font-family: 'WenQuanYi Zen Hei'; fill: #243349" transform="translate(509.921875 791.395888)">四种关系矩阵加权求和得到A</text>
+    <text style="font-size: 8px; font-family: 'WenQuanYi Zen Hei'; fill: #243349" transform="translate(488.16 800.787138)">混合权重跨输入共享，不是任务动态生成</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 8px; font-family: 'WenQuanYi Zen Hei'; fill: #243349" transform="translate(497.949375 972.968734)">A×V → 合并头 → Conv1×1 96→96</text>
+    <text style="font-size: 8px; font-family: 'WenQuanYi Zen Hei'; fill: #243349" transform="translate(479.884375 982.077984)">接回Transformer第1条残差；随后LN2和GDFN</text>
+    <text style="font-size: 8px; font-family: 'WenQuanYi Zen Hei'; fill: #243349" transform="translate(495.88875 991.301234)">本TKSA始终保持 sparse_progress=1</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 15px; font-family: 'WenQuanYi Zen Hei'; fill: #243349" transform="translate(485.927578 19.415625)">已训练 TKSA 完整展开</text>
+    <text style="font-size: 15px; font-family: 'WenQuanYi Zen Hei'; fill: #243349" transform="translate(272.024063 36.937031)">当前两条空频路线仅 decoder_level1.2 使用TKSA：C=96，heads=1；其他43块为MDTA</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p788de8fbc1">
+   <rect x="7.2" y="50.937031" width="1105.92" height="1077.12"/>
+  </clipPath>
+ </defs>
+</svg>

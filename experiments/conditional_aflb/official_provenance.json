@@ -1,0 +1,13 @@
+{
+  "repository": "https://github.com/c-yn/AdaIR",
+  "commit": "ccb8b98e49614e07badd0641e5163fa7635c2f02",
+  "file": "net/model.py",
+  "retrieved_date": "2026-11-26",
+  "file_sha256": "0c3174ddce0c09fa9cf283f1c436a9e5e3075becfb863c727d3fff90e97a19c3",
+  "fft_ast_sha256": "15b5847e3c07f7ae27d935c9d92bf71b46d83e8c3c4966ba973f3d6de471a28e",
+  "local_fft_ast_matches": true,
+  "source_url": "https://github.com/c-yn/AdaIR/blob/ccb8b98e49614e07badd0641e5163fa7635c2f02/net/model.py",
+  "mask_expression": "int((h//128)*sigmoid(...))",
+  "observation": "Public main source has the same mask half-size expression as local net/model_original.py. At training patch128, Fre feature sizes16/32/64 yield empty low masks.",
+  "limitation": "This identifies public source behavior, not the exact private training history of released weights. A minimum-one-bin control is an experimental intervention, not a proven intended correction."
+}

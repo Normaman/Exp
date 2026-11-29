@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="1120.32pt" height="1042.126923pt" viewBox="0 0 1120.32 1042.126923" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-11-01T10:36:13.200633</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.9, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 1042.126923 
+L 1120.32 1042.126923 
+L 1120.32 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 49.949849 142.250214 
+L 1070.370151 142.250214 
+Q 1077.804908 142.250214 1077.804908 148.974709 
+L 1077.804908 382.650909 
+Q 1077.804908 389.375404 1070.370151 389.375404 
+L 49.949849 389.375404 
+Q 42.515092 389.375404 42.515092 382.650909 
+L 42.515092 148.974709 
+Q 42.515092 142.250214 49.949849 142.250214 
+z
+" clip-path="url(#pc9b695c964)" style="fill: #e7f5ed; stroke: #61738a; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 49.949849 444.852488 
+L 1070.370151 444.852488 
+Q 1077.804908 444.852488 1077.804908 451.576983 
+L 1077.804908 651.630709 
+Q 1077.804908 658.355203 1070.370151 658.355203 
+L 49.949849 658.355203 
+Q 42.515092 658.355203 42.515092 651.630709 
+L 42.515092 451.576983 
+Q 42.515092 444.852488 49.949849 444.852488 
+z
+" clip-path="url(#pc9b695c964)" style="fill: #fff0ce; stroke: #61738a; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 49.949849 713.832287 
+L 1070.370151 713.832287 
+Q 1077.804908 713.832287 1077.804908 720.556782 
+L 1077.804908 903.79927 
+Q 1077.804908 910.523765 1070.370151 910.523765 
+L 49.949849 910.523765 
+Q 42.515092 910.523765 42.515092 903.79927 
+L 42.515092 720.556782 
+Q 42.515092 713.832287 49.949849 713.832287 
+z
+" clip-path="url(#pc9b695c964)" style="fill: #eeeeef; stroke: #61738a; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 10px; font-family: 'WenQuanYi Zen Hei'; fill: #243349" transform="translate(525.16 245.642809)">训练与推理接口</text>
+    <text style="font-size: 10px; font-family: 'WenQuanYi Zen Hei'; fill: #243349" transform="translate(385.97875 257.346246)">网络只接收退化RGB图像；没有干净图、任务标签、专家或CLIP作为推理输入。</text>
+    <text style="font-size: 10px; font-family: 'WenQuanYi Zen Hei'; fill: #243349" transform="translate(386.520156 268.862184)">训练为五任务各20%：denoise sigma25、derain、dehaze、deblur、enhance。</text>
+    <text style="font-size: 10px; font-family: 'WenQuanYi Zen Hei'; fill: #243349" transform="translate(385.856094 280.863746)">Decoder、Latent、down3_4和频率模块解冻；其余Encoder和较早下采样冻结。</text>
+    <text style="font-size: 10px; font-family: 'WenQuanYi Zen Hei'; fill: #243349" transform="translate(436.164688 292.426559)">40轮恒定学习率；每5轮报告；不自动停训或降学习率。</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 10px; font-family: 'WenQuanYi Zen Hei'; fill: #243349" transform="translate(530.16 531.236658)">迁移执行路径</text>
+    <text style="font-size: 10px; font-family: 'WenQuanYi Zen Hei'; fill: #243349" transform="translate(424.421719 543.105096)">alpha=0：直接执行完整旧FreModule，与最优载体输出一致。</text>
+    <text style="font-size: 10px; font-family: 'WenQuanYi Zen Hei'; fill: #243349" transform="translate(381.220938 554.902283)">0&lt;alpha&lt;1：计算新融合与冻结旧聚合的加权结果。1536次成功更新后alpha=1。</text>
+    <text style="font-size: 10px; font-family: 'WenQuanYi Zen Hei'; fill: #243349" transform="translate(362.681875 566.442596)">alpha=1：跳过旧 channel_cross_agg，仍保留/训练FFT、软截止头、频带CA与FreRefine。</text>
+    <text style="font-size: 10px; font-family: 'WenQuanYi Zen Hei'; fill: #243349" transform="translate(400.184219 578.502283)">新输出头零初始化；初始化无损仅指alpha0，不能推断纯替换性能无损。</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 9px; font-family: 'WenQuanYi Zen Hei'; fill: #243349" transform="translate(466.951641 793.601042)">checkpoint中保留、当前前向不执行的兼容模块</text>
+    <text style="font-size: 9px; font-family: 'WenQuanYi Zen Hei'; fill: #243349" transform="translate(343.27125 804.260698)">每尺度 legacy.conv（旧3×3输入卷积，实际使用conv1）、score_gen（旧7×7）、rate_conv（旧截止预测）。</text>
+    <text style="font-size: 9px; font-family: 'WenQuanYi Zen Hei'; fill: #243349" transform="translate(382.206094 815.104292)">conditioning="mask"，无task_feature/task_classifier/局部任务调制；_modulate为恒等。</text>
+    <text style="font-size: 9px; font-family: 'WenQuanYi Zen Hei'; fill: #243349" transform="translate(433.336641 826.000198)">arm/version/progress等buffer用于校验或调度，不是恢复分支。</text>
+    <text style="font-size: 9px; font-family: 'WenQuanYi Zen Hei'; fill: #243349" transform="translate(458.822109 836.853917)">激活检查点只影响重计算/显存，不是新增网络层。</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 15px; font-family: 'WenQuanYi Zen Hei'; fill: #243349" transform="translate(455.16 19.65)">训练迁移、保留模块与结构核对</text>
+    <text style="font-size: 15px; font-family: 'WenQuanYi Zen Hei'; fill: #243349" transform="translate(359.812734 37.469531)">这些说明区分实际执行路径、checkpoint兼容字段与训练设置</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pc9b695c964">
+   <rect x="7.2" y="51.469531" width="1105.92" height="983.457391"/>
+  </clipPath>
+ </defs>
+</svg>
