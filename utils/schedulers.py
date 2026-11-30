@@ -300,6 +300,12 @@ class LinearWarmupCosineAnnealingLR(_LRScheduler):
                 UserWarning,
             )
 
+        # With no warmup, begin at each parameter group's configured base LR.
+        # Otherwise the generic warmup-start branch below sets every group to
+        # warmup_start_lr (usually zero), and the cosine ratio then keeps the
+        # optimizer at zero for the entire run.
+        if self.warmup_epochs == 0 and self.last_epoch == 0:
+            return self.base_lrs
         if self.last_epoch == 0:
             return [self.warmup_start_lr] * len(self.base_lrs)
         if self.last_epoch < self.warmup_epochs:
