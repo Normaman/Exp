@@ -114,7 +114,12 @@ class CartFreModule(OriginalFreModule):
         high = self.channel_cross_l(high, y)
         low = self.channel_cross_h(low, y)
         low, high = self._modulate(low, high, y, task_feature)
-        aggregate = self.frequency_refine(low, high)
+        if hasattr(self.frequency_refine, "forward_with_context"):
+            aggregate = self.frequency_refine.forward_with_context(
+                low, high, image=x, restoration=y
+            )
+        else:
+            aggregate = self.frequency_refine(low, high)
         output = self.channel_cross_agg(y, aggregate)
         return output * self.para1 + y * self.para2
 
