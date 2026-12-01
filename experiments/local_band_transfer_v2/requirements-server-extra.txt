@@ -1,0 +1,5 @@
+# Additional launcher/trainer/test dependencies for the inspected AutoDL image.
+# Deliberately does not install/replace torch, torchvision, CUDA, or numpy.
+lightning==2.6.6
+rich==15.0.0
+pytest==8.3.5

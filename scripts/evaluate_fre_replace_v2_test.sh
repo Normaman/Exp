@@ -2,8 +2,24 @@
 set -euo pipefail
 cd "$(dirname "${BASH_SOURCE[0]}")/.."
 
-PYTHON_BIN="${ADAIR_PYTHON:-/home/ecust/miniconda3/envs/dl/bin/python}"
-DATA_ROOT="${ADAIR_TEST_ROOT:-/home/ecust/project/data/test}"
+export OMP_NUM_THREADS="${OMP_NUM_THREADS:-2}"
+export MKL_NUM_THREADS="${MKL_NUM_THREADS:-2}"
+if [[ -n "${ADAIR_PYTHON:-}" ]]; then
+  PYTHON_BIN="$ADAIR_PYTHON"
+elif [[ -x /root/miniconda3/bin/python ]]; then
+  PYTHON_BIN=/root/miniconda3/bin/python
+elif [[ -x /home/ecust/miniconda3/envs/dl/bin/python ]]; then
+  PYTHON_BIN=/home/ecust/miniconda3/envs/dl/bin/python
+else
+  PYTHON_BIN=python
+fi
+if [[ -n "${ADAIR_TEST_ROOT:-}" ]]; then
+  DATA_ROOT="$ADAIR_TEST_ROOT"
+elif [[ -d /root/autodl-tmp/test ]]; then
+  DATA_ROOT=/root/autodl-tmp/test
+else
+  DATA_ROOT=/home/ecust/project/data/test
+fi
 OUTPUT_ROOT="${ADAIR_OUTPUT_ROOT:-experiment_results/fre_replace_v2/evaluations}"
 CKPT="${1:?Usage: $0 checkpoint.ckpt [native|no_prompt|shuffle_prompt]}"
 PROMPT="${2:-native}"
