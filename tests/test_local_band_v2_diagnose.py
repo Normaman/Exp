@@ -1,4 +1,6 @@
 import copy
+import json
+from types import SimpleNamespace
 
 import pytest
 import torch
@@ -6,9 +8,10 @@ from torch import nn
 
 from experiments.local_band_transfer_v2.diagnose import (
     LEVELS, MODES, cosine, image_metrics, intervention, parameter_group, parser,
-    summarize_gradients, summarize_interventions,
+    summarize_gradients, summarize_interventions, task_gradients,
 )
 from experiments.local_band_transfer_v2.operators import LocalCrossBandRefine
+from experiments.local_band_transfer_v2.trace_writeback import capture
 
 
 class Carrier(nn.Module):
@@ -132,3 +135,74 @@ def test_cli_exposes_actual_launch_options():
         "--output", "results", "--test-root", "test", "--stage", "both"])
     assert args.ckpt.name == "epoch61.ckpt" and args.device == "cpu"
     assert args.rounds == 8 and args.gradient_batch == 2
+
+
+def test_task_gradient_screen_never_updates_parameters_or_populates_grad(tmp_path):
+    class Net(nn.Module):
+        def __init__(self):
+            super().__init__()
+            self.encoder_level1 = nn.Conv2d(3, 3, 1)
+            self.latent = nn.Conv2d(3, 3, 1)
+            self.decoder_level1 = nn.Conv2d(3, 3, 1)
+            self.fre1 = nn.Conv2d(3, 3, 1)
+
+        def forward(self, x):
+            return self.fre1(self.decoder_level1(self.latent(self.encoder_level1(x))))
+
+        def is_permanently_frozen_parameter(self, name):
+            return False
+
+    class Data:
+        sample_ids = [dict(de_type=t, clean_id=f"scene{i}_frame.png")
+                      for t in (1, 3, 4, 5, 6) for i in range(4)]
+
+        def __getitem__(self, index):
+            g = torch.Generator().manual_seed(index)
+            x = torch.rand(3, 8, 8, generator=g)
+            return None, x, x * .9
+
+    net = Net().eval()
+    initial = copy.deepcopy(net.state_dict())
+    args = SimpleNamespace(seed=61, rounds=2, gradient_batch=2, device="cpu", output=tmp_path)
+    result = task_gradients(net, Data(), args)
+    assert result["status"] == "complete"
+    assert all(p.grad is None for p in net.parameters())
+    for k,v in net.state_dict().items():
+        torch.testing.assert_close(v, initial[k], rtol=0, atol=0)
+    report = json.loads((tmp_path / "gradient-summary.json").read_text())
+    assert len(report["pairs"]) == 4 * 10
+    assert all(r["count"] == 2 for r in report["pairs"])
+    assert all(r["count"] == 1 for r in report["within_task_consistency"])
+
+
+@torch.inference_mode()
+def test_writeback_capture_including_disabled_refine_restores_nested_methods():
+    class Fre(nn.Module):
+        def __init__(self):
+            super().__init__()
+            self.frequency_refine = LocalCrossBandRefine(3)
+            self.channel_cross_agg = nn.Identity()
+
+        def forward(self, x, image):
+            a = self.frequency_refine.forward_with_context(x, x, image=image, restoration=x)
+            return x + .3 * self.channel_cross_agg(a)
+
+    class Net(nn.Module):
+        def __init__(self):
+            super().__init__()
+            for level in LEVELS: setattr(self, level, Fre())
+
+        def forward(self, x):
+            image = x
+            for level in LEVELS: x = getattr(self, level)(x, image)
+            return x
+
+    net = Net().eval().requires_grad_(False)
+    x = torch.rand(1, 3, 16, 16)
+    expected = net(x)
+    with intervention(net, "no_wavelet", ("fre2",)), capture(net) as records:
+        net(x)
+    torch.testing.assert_close(records["fre2"]["aggregate"], records["fre2"]["input"], rtol=0, atol=0)
+    assert all(set(v) == {"input", "aggregate", "tail", "fre_output"} for v in records.values())
+    torch.testing.assert_close(net(x), expected, rtol=0, atol=0)
+    assert not any(m._forward_hooks or m._forward_pre_hooks for m in net.modules())
