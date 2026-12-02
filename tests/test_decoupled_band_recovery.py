@@ -63,6 +63,32 @@ def test_three_operator_arms_have_identical_initial_parameters_and_capacity():
         for other in operators[1:]:torch.testing.assert_close(value,other.state_dict()[name],rtol=0,atol=0)
 
 
+def test_source_relocation_preserves_provenance_and_checkpoint(tmp_path,monkeypatch):
+    from experiments.decoupled_band_recovery import loading
+    from experiments.coherent_band_recovery.training import identity
+    from utils.evaluation_progress import file_digest
+    backbone=tmp_path/"relocated-v2.ckpt";backbone.write_bytes(b"original V2 contents")
+    cfg=dict(arm="haar",init_ckpt="/unavailable/local/v2.ckpt",
+             source_sha256=file_digest(backbone),code_sha256={})
+    checkpoint=tmp_path/"phase7.ckpt"
+    torch.save(dict(hyper_parameters=dict(cfg=cfg),coherent_recipe_sha256=identity(cfg),
+                    state_dict={},epoch=6,global_step=2688),checkpoint)
+    source=nn.Identity();received=[]
+    def fake_load(moved):
+        received.append(moved)
+        return source,nn.Identity(),dict(epoch=61)
+    monkeypatch.setattr(loading,"load_v3",fake_load)
+    before=file_digest(checkpoint)
+    model,meta=loading.load_source(checkpoint,backbone)
+    assert model is source and meta["epoch"]==7
+    assert received[0]["init_ckpt"]==str(backbone.resolve())
+    assert cfg["init_ckpt"]=="/unavailable/local/v2.ckpt"
+    assert file_digest(checkpoint)==before
+    backbone.write_bytes(b"wrong checkpoint")
+    with pytest.raises(RuntimeError,match="original source checkpoint changed"):
+        loading.load_source(checkpoint,backbone)
+
+
 def test_decoupled_minus_coupled_is_exactly_prior_weighted_band_restoration():
     local=prototype("decoupled_local");activate(local)
     coupled=prototype("coupled_local");coupled.load_state_dict(local.state_dict())

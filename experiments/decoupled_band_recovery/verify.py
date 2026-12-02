@@ -22,10 +22,15 @@ from utils.evaluation_progress import atomic_json,file_digest
 def main():
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument("--ckpt",type=Path,default=ROOT/"experiment_results/coherent_band_recovery/diagnose-local-paused-v1/inputs/phase7.ckpt")
+    p.add_argument("--source-backbone",type=Path,help="Relocated V2 source; content SHA256 remains mandatory")
+    p.add_argument("--train-root",type=Path,default=ROOT/"data_reduced/Train")
+    p.add_argument("--lists-root",type=Path,default=ROOT/"data_reduced/lists")
+    p.add_argument("--batch-size",type=int,default=1,help="Bounded backward memory check only, not formal training")
     p.add_argument("--device",choices=("cpu","cuda"),default="cpu")
     p.add_argument("--output",type=Path,required=True)
     p.add_argument("--skip-examples",action="store_true")
     args=p.parse_args()
+    if args.batch_size<1:raise ValueError("Use a positive benchmark batch size")
     if args.output.exists():raise FileExistsError("Use a new verification output")
     if args.device=="cuda":
         from experiments.local_band_transfer_v2.run import check_gpu_idle
@@ -33,9 +38,9 @@ def main():
     device=torch.device(args.device);torch.set_num_threads(2);torch.manual_seed(20261202)
     torch.backends.cuda.matmul.allow_tf32=False;torch.backends.cudnn.allow_tf32=False
     torch.backends.cudnn.benchmark=False;torch.use_deterministic_algorithms(True,warn_only=True)
-    digest=file_digest(args.ckpt);source,meta=load_source(args.ckpt)
+    digest=file_digest(args.ckpt);source,meta=load_source(args.ckpt,args.source_backbone)
     source.eval().requires_grad_(False);source_before=state_digest(source)
-    cfg=dict(seed=20261201,patch_size=192,samples_per_epoch=3072,train_root=str(ROOT/"data_reduced/Train"),lists_root=str(ROOT/"data_reduced/lists"))
+    cfg=dict(seed=20261201,patch_size=192,samples_per_epoch=3072,train_root=str(args.train_root.resolve()),lists_root=str(args.lists_root.resolve()))
     _,val=datasets(cfg);samples=[]
     for index in select_indices(val.base.sample_ids,[1,3,4,5,6],1,6132026):
         record=val.base.sample_ids[index];_,x,y=val.base[index]
@@ -72,7 +77,8 @@ def main():
         _,trainability=optimizer_groups(net,5e-6,5e-5)
         gradient={};resource={}
         if arm!="base":
-            _,x,y=samples[0];x,y=x.to(device),y.to(device)
+            _,x,y=samples[0]
+            x,y=x.repeat(args.batch_size,1,1,1).to(device),y.repeat(args.batch_size,1,1,1).to(device)
             if device.type=="cuda":torch.cuda.synchronize();torch.cuda.reset_peak_memory_stats()
             started=time.perf_counter()
             with torch.autocast(device.type,dtype=torch.bfloat16):loss=(net(x).float()-y).abs().mean()
@@ -88,7 +94,7 @@ def main():
                 if arm=="coupled_local" and any(n!=0 for n in values):raise RuntimeError("Coupled zero-init control no longer matches formula")
                 gradient[f"fre{level}"]=dict(score_readout_norm=score,value_readout_norms=values)
             if not torch.isfinite(loss) or not all(torch.isfinite(p.grad).all() for p in net.parameters() if p.grad is not None):raise RuntimeError("Nonfinite backward")
-            resource=dict(batch=1,patch=192,precision="BF16_training_FP32_L1",forward_backward_seconds=elapsed,
+            resource=dict(batch=args.batch_size,patch=192,precision="BF16_training_FP32_L1",forward_backward_seconds=elapsed,
                 peak_allocated_mib=torch.cuda.max_memory_allocated()/2**20 if device.type=="cuda" else None,
                 limitation="Single forward/backward, no optimizer/data-loader/checkpoint overhead; not epoch ETA")
             net.zero_grad(set_to_none=True)
