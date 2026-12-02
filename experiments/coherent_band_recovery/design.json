@@ -1,0 +1,52 @@
+{
+  "status": "isolated prototype; no formal training or quality improvement established",
+  "research_question": "Can cross-band evidence improve same-band spatial recovery, rather than merely weight a negligible optional cross-band message?",
+  "source": "An explicitly loaded V2 proposal checkpoint, initially epoch61 for the paired study",
+  "scope": ["fre1", "fre2", "fre3"],
+  "removed": ["V2 RGB prompt encoder", "12 directed cross-band value messages", "independent sigmoid compatibility gates"],
+  "retained": ["AdaIR encoder/latent/decoder", "current fixed0.12 smooth FFT guidance", "both guidance cross attentions", "V2 target-and-guide base correction with messages zeroed", "old tail CA for the BASE term only"],
+  "new_operator": {
+    "representations": ["Haar LL/LH/HL/HH", "matched four-polyphase-cell control"],
+    "reference_support": "self plus 3x3 offsets at dilation1 and2, with duplicate centers removed: 17 candidates",
+    "matching": "target/source restoration descriptors and target/source guidance descriptors; shared spatial references across four bands within each head",
+    "values": "independent, nonzero, nonlinear SAME-band value transforms; no other-band coefficient is copied as a target value",
+    "update": "sum((learned_probability - fixed_valid_center_prior) * candidate_value)",
+    "writeback": "direct additive innovation in the Fre output feature space, outside old channel CA and para1",
+    "initialization": "zero score readout gives zero innovation but nonzero first-gradient through nonzero values; no additional zero output projection or near-zero learnable gamma"
+  },
+  "migration_limit": "Initial equivalence is to V2 with messages=0, NOT native V2. Real-checkpoint PSNR/ROI changes must be audited; no unbounded fitting.",
+  "phase1_training_arms_planned_not_launched": {
+    "current_v2_control": "same-source V2 continuation under the exact optimizer/data/budget policy of the new arms; NOT another official-AdaIR reproduction",
+    "polyphase_direct": "new spatial recovery using four pixel phases; same allocated and trainable parameter counts as Haar",
+    "haar_direct": "new joint-band spatial recovery with direct writeback"
+  },
+  "phase2_only_if_phase1_supports_progress": [
+    "Haar with new guidance disabled but base guidance intact: extra guidance contribution",
+    "Haar innovation through old tail CA versus direct writeback: writeback contribution",
+    "shared versus independent per-band reference distributions: geometric-coupling contribution; requires implementation and reporting capacity/FLOP differences"
+  ],
+  "shared_training_policy_to_finalize_with_launcher": {
+    "tasks": ["denoise_25", "derain", "dehaze", "deblur", "enhance"],
+    "sampling": "uniform_restoration, same fixed train/validation split and matched sample RNG",
+    "loss": "L1 for all tasks; no new FFT/gradient/task-weight/PCGrad changes in phase1",
+    "trainability": "all active encoder/latent/decoder/base/new parameters; fixed cutoff stays frozen; launcher must explicitly handle unused legacy predictors",
+    "budget": "equal optimizer-update budgets, effective batch and patch size, not merely equal epoch labels",
+    "optimizer": "one explicit common restart-or-migration policy for ALL arms; historical native-Adam continuation is not automatically an equal-policy control",
+    "reports": "every5epochs; no automatic stop or LR reduction"
+  },
+  "mechanism_evidence": [
+    "native must outperform fixed/no-condition/shuffled alternatives on average, not merely produce visibly different outputs",
+    "report image-level PSNR/SSIM plus fixed-GT structure error and flat residual proxies",
+    "image24/74 remain historical illustrations, not training or model-selection examples",
+    "record kernel gradients, probability changes, innovation amplitude and final-output intervention effects"
+  ],
+  "limitations": [
+    "No known-clean structural reference; rain can also be spatially consistent",
+    "No guarantee that preserving a constant field preserves all fine texture",
+    "Critically sampled Haar/polyphase cells are shift sensitive; check one-pixel alignment perturbations rather than assuming translation equivariance",
+    "Shared weights plus identical linear band transforms can commute with Haar; that alone is not a new frequency recovery mechanism",
+    "Neutral initialization and nonzero gradients establish trainability, not learned usefulness",
+    "This retains a base term and adds a differential local writeback; it is NOT complete deletion of the original FreModule",
+    "Paper novelty requires related-work comparison and matched training evidence, not module naming"
+  ]
+}
