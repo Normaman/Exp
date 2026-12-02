@@ -3,7 +3,7 @@
 This retains the effective base correction AND old CA for its base term.
 Only the NEW centered innovation bypasses that CA/para1. It is not a claim
 that all of FreModule was deleted, or that neutrality implies effectiveness.
-There is deliberately no formal-training launcher in this prototype.
+The isolated local training entry does not modify historical experiment code.
 """
 import copy
 

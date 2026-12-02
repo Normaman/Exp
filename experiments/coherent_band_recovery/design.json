@@ -1,5 +1,5 @@
 {
-  "status": "isolated prototype; no formal training or quality improvement established",
+  "status": "isolated prototype with verified local training launcher; no formal training or quality improvement established",
   "research_question": "Can cross-band evidence improve same-band spatial recovery, rather than merely weight a negligible optional cross-band message?",
   "source": "An explicitly loaded V2 proposal checkpoint, initially epoch61 for the paired study",
   "scope": ["fre1", "fre2", "fre3"],
@@ -25,14 +25,18 @@
     "Haar innovation through old tail CA versus direct writeback: writeback contribution",
     "shared versus independent per-band reference distributions: geometric-coupling contribution; requires implementation and reporting capacity/FLOP differences"
   ],
-  "shared_training_policy_to_finalize_with_launcher": {
+  "shared_training_policy": {
     "tasks": ["denoise_25", "derain", "dehaze", "deblur", "enhance"],
     "sampling": "uniform_restoration, same fixed train/validation split and matched sample RNG",
     "loss": "L1 for all tasks; no new FFT/gradient/task-weight/PCGrad changes in phase1",
-    "trainability": "all active encoder/latent/decoder/base/new parameters; fixed cutoff stays frozen; launcher must explicitly handle unused legacy predictors",
+    "trainability": "all active encoder/latent/decoder/base/new parameters; fixed cutoff and unused conv/score_gen/rate_conv stay frozen",
     "budget": "equal optimizer-update budgets, effective batch and patch size, not merely equal epoch labels",
-    "optimizer": "one explicit common restart-or-migration policy for ALL arms; historical native-Adam continuation is not automatically an equal-policy control",
-    "reports": "every5epochs; no automatic stop or LR reduction"
+    "optimizer": "fresh AdamW (betas0.9/0.999, eps1e-8, weight_decay0.01) for ALL arms at this phase boundary; resume restores this phase's state; constant pretrained LR5e-6 and new-operator LR5e-5 by default",
+    "reports": "every5epochs; no automatic stop or LR reduction",
+    "local_defaults": "20 additional epochs, batch1 x accumulation8, patch192, 3072 samples/epoch (3072 microbatches and384 updates), seed20261201, BF16 training; Haar only unless --arms v2 polyphase haar",
+    "validation": "all370 scene-split validation center crops each epoch at FP32; frozen-source METRICS cached by content and protocol; current model never cached; macro-best and last only",
+    "interventions": "every5epochs, first2 fixed validation crops each for rain/noise; fixed_weights/no_condition/shuffle_condition/shuffle_weights; not used for checkpoint selection",
+    "data_pairing": "epoch-addressable uniform weighted sampler plus per-draw CPU augmentation/noise seeds, shared across arms and independent of worker count"
   },
   "mechanism_evidence": [
     "native must outperform fixed/no-condition/shuffled alternatives on average, not merely produce visibly different outputs",

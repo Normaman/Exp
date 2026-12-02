@@ -1,0 +1,21 @@
+{
+  "status": "isolated implementation with synthetic and real-checkpoint init/gradient/memory verification; no formal training or efficacy claim",
+  "diagnostic_basis": "V3 phase7: image-shared scores did not hurt the small rain/noise cohort; removing band-specific nonlinear values barely changed outputs; old shuffle_weights mixed boundary priors and is not reused",
+  "change": "Reorganize the existing three-scale spatial operator, not add an expert/RGB branch or replace the entire FreModule",
+  "coupled_control": "Delta_b=sum_j (A-A0)_pj * (Z_b(j)+R_b(j))",
+  "decoupled_proposal": "Delta_b=sum_j (A-A0)_pj * Z_b(j) + sum_j A_pj * R_b(j)",
+  "value_restoration": "Four independently parameterized channel-bottleneck + depthwise3x3 + channel-projection operators; each R_b receives current and guidance features of its own Haar band",
+  "initialization": "Routing readout zero => A=A0; value readouts zero => R=0; all arms equal the phase7 V3 network with its old weak spatial innovation removed, NOT native phase7 V3",
+  "first_gradient": "Decoupled value readouts receive gradients weighted by A0; the same-capacity coupled control deliberately retains the zero first-gradient of value readouts",
+  "retained": ["trained phase7 encoder/latent/decoder", "trained carrier base correction", "fixed0.12 smooth FFT guidance", "front guidance cross attentions", "base tail channel attention and residual interface", "direct writeback of the new innovation"],
+  "removed": ["old V3 17-neighbor differential spatial operator and weak nonlinear values"],
+  "arms": {
+    "base": "common trained carrier/backbone only; lower capacity, optional continuation control; not original AdaIR",
+    "coupled_local": "same new value capacity/router as proposal, but old A-A0 value coupling",
+    "decoupled_shared": "decoupled values; per-image spatially averaged matching logits, destination support/prior preserved",
+    "decoupled_local": "decoupled values; local matching logits"
+  },
+  "training": "same paired sample/augmentation RNG, five uniform tasks with noise25 only, L1 only, all active backbone trainable, constant old LR5e-6/new LR5e-5, fresh AdamW for ALL arms, default20 additional epochs, batch1xaccum8/patch192/3072samples",
+  "validation": "all370 crop-validation samples per epoch, FP32 and source-metric cache, macro-best + last only; every5epochs report window trends and off/fixed-reference/shared-reference/identity-value/condition/score-shuffle sensitivities; no auto-stop or LR decay",
+  "limits": ["Unblocked gradients do not guarantee useful learned values", "Locality/extra capacity alone is not a sufficient paper novelty claim", "No known-clean structural reference or semantic rain/texture separation is assumed", "The initial benefit/harm of removing old V3 innovation is excluded by the common reference", "Inference interventions do not replace paired trained ablations", "Haar critical sampling remains shift sensitive", "The three active operators have identical parameter counts, but are not guaranteed identical runtime", "Preserving initial output does not guarantee later texture preservation"]
+}
