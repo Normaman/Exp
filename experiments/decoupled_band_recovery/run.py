@@ -23,6 +23,7 @@ def parser():
     p.add_argument("--tag",default="decoupled-band-v4-local-v1")
     p.add_argument("--arms",nargs="+",choices=ARMS,default=["decoupled_local"])
     p.add_argument("--init-ckpt",type=Path,default=ROOT/"experiment_results/coherent_band_recovery/diagnose-local-paused-v1/inputs/phase7.ckpt")
+    p.add_argument("--source-backbone",type=Path,help="Relocated original V2 checkpoint; SHA256 must match V3 provenance")
     p.add_argument("--train-root",type=Path,default=ROOT/"data_reduced/Train")
     p.add_argument("--lists-root",type=Path,default=ROOT/"data_reduced/lists")
     p.add_argument("--epochs",type=int,default=20)
@@ -48,6 +49,9 @@ def recipe(args,arm):
         allocated_capacity_control="coupled_local/decoupled_shared/decoupled_local have identical parameter tensors",
         initialization="ALL arms equal V3-off, NOT native V3; old spatial operator removed, routing readout/value readouts zeroed")
     cfg["code_sha256"].update({n:file_digest(ROOT/n) for n in NEW_SOURCES})
+    if args.source_backbone is not None:
+        cfg["source_backbone"]=str(args.source_backbone.resolve(strict=True))
+        cfg["source_backbone_sha256"]=file_digest(args.source_backbone)
     return cfg
 
 
