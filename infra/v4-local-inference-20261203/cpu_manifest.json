@@ -1,0 +1,1229 @@
+{
+  "checkpoint": "/root/Exp/experiment_checkpoints/decoupled-band-v4-4090-v1-decoupled_local/last.ckpt",
+  "checkpoint_sha256": "563c39fc5a48ee4f01a4abd41db96bb6ebfed454940f570dc475ec6dcf256f0f",
+  "phase_epoch": 20,
+  "training_recipe_sha256": "2dc421ffe5caccff7cdc4cd950cc453d4df202e3c4f155219aeb1e9bcdf17737",
+  "diagnostic_sha256": "32ed4f42d77e3c7b74e4a819c50949a436388ddae53f2fdfc381edb2f6d75a1e",
+  "seed": 20261203,
+  "device": "cpu",
+  "precision": "FP32_no_TF32",
+  "threads": 1,
+  "torch": "2.12.1+cu130",
+  "pilot": false,
+  "samples": [
+    {
+      "dataset_index": 100,
+      "task": "derain",
+      "image": "/root/autodl-tmp/data_reduced/Train/Derain/rainy/rain-115.png",
+      "scene": "115"
+    },
+    {
+      "dataset_index": 101,
+      "task": "derain",
+      "image": "/root/autodl-tmp/data_reduced/Train/Derain/rainy/rain-127.png",
+      "scene": "127"
+    },
+    {
+      "dataset_index": 102,
+      "task": "derain",
+      "image": "/root/autodl-tmp/data_reduced/Train/Derain/rainy/rain-134.png",
+      "scene": "134"
+    },
+    {
+      "dataset_index": 103,
+      "task": "derain",
+      "image": "/root/autodl-tmp/data_reduced/Train/Derain/rainy/rain-137.png",
+      "scene": "137"
+    },
+    {
+      "dataset_index": 104,
+      "task": "derain",
+      "image": "/root/autodl-tmp/data_reduced/Train/Derain/rainy/rain-154.png",
+      "scene": "154"
+    },
+    {
+      "dataset_index": 105,
+      "task": "derain",
+      "image": "/root/autodl-tmp/data_reduced/Train/Derain/rainy/rain-157.png",
+      "scene": "157"
+    },
+    {
+      "dataset_index": 106,
+      "task": "derain",
+      "image": "/root/autodl-tmp/data_reduced/Train/Derain/rainy/rain-159.png",
+      "scene": "159"
+    },
+    {
+      "dataset_index": 107,
+      "task": "derain",
+      "image": "/root/autodl-tmp/data_reduced/Train/Derain/rainy/rain-174.png",
+      "scene": "174"
+    },
+    {
+      "dataset_index": 108,
+      "task": "derain",
+      "image": "/root/autodl-tmp/data_reduced/Train/Derain/rainy/rain-177.png",
+      "scene": "177"
+    },
+    {
+      "dataset_index": 109,
+      "task": "derain",
+      "image": "/root/autodl-tmp/data_reduced/Train/Derain/rainy/rain-179.png",
+      "scene": "179"
+    },
+    {
+      "dataset_index": 110,
+      "task": "derain",
+      "image": "/root/autodl-tmp/data_reduced/Train/Derain/rainy/rain-181.png",
+      "scene": "181"
+    },
+    {
+      "dataset_index": 111,
+      "task": "derain",
+      "image": "/root/autodl-tmp/data_reduced/Train/Derain/rainy/rain-183.png",
+      "scene": "183"
+    },
+    {
+      "dataset_index": 112,
+      "task": "derain",
+      "image": "/root/autodl-tmp/data_reduced/Train/Derain/rainy/rain-193.png",
+      "scene": "193"
+    },
+    {
+      "dataset_index": 113,
+      "task": "derain",
+      "image": "/root/autodl-tmp/data_reduced/Train/Derain/rainy/rain-2.png",
+      "scene": "2"
+    },
+    {
+      "dataset_index": 114,
+      "task": "derain",
+      "image": "/root/autodl-tmp/data_reduced/Train/Derain/rainy/rain-23.png",
+      "scene": "23"
+    },
+    {
+      "dataset_index": 115,
+      "task": "derain",
+      "image": "/root/autodl-tmp/data_reduced/Train/Derain/rainy/rain-48.png",
+      "scene": "48"
+    },
+    {
+      "dataset_index": 116,
+      "task": "derain",
+      "image": "/root/autodl-tmp/data_reduced/Train/Derain/rainy/rain-64.png",
+      "scene": "64"
+    },
+    {
+      "dataset_index": 117,
+      "task": "derain",
+      "image": "/root/autodl-tmp/data_reduced/Train/Derain/rainy/rain-71.png",
+      "scene": "71"
+    },
+    {
+      "dataset_index": 118,
+      "task": "derain",
+      "image": "/root/autodl-tmp/data_reduced/Train/Derain/rainy/rain-92.png",
+      "scene": "92"
+    },
+    {
+      "dataset_index": 119,
+      "task": "derain",
+      "image": "/root/autodl-tmp/data_reduced/Train/Derain/rainy/rain-93.png",
+      "scene": "93"
+    },
+    {
+      "dataset_index": 5,
+      "task": "denoise_25",
+      "image": "/root/autodl-tmp/data_reduced/Train/Denoise/00735.bmp",
+      "scene": "00735"
+    },
+    {
+      "dataset_index": 10,
+      "task": "denoise_25",
+      "image": "/root/autodl-tmp/data_reduced/Train/Denoise/01097.bmp",
+      "scene": "01097"
+    },
+    {
+      "dataset_index": 11,
+      "task": "denoise_25",
+      "image": "/root/autodl-tmp/data_reduced/Train/Denoise/01133.bmp",
+      "scene": "01133"
+    },
+    {
+      "dataset_index": 16,
+      "task": "denoise_25",
+      "image": "/root/autodl-tmp/data_reduced/Train/Denoise/01484.bmp",
+      "scene": "01484"
+    },
+    {
+      "dataset_index": 19,
+      "task": "denoise_25",
+      "image": "/root/autodl-tmp/data_reduced/Train/Denoise/01776.bmp",
+      "scene": "01776"
+    },
+    {
+      "dataset_index": 22,
+      "task": "denoise_25",
+      "image": "/root/autodl-tmp/data_reduced/Train/Denoise/02010.bmp",
+      "scene": "02010"
+    },
+    {
+      "dataset_index": 34,
+      "task": "denoise_25",
+      "image": "/root/autodl-tmp/data_reduced/Train/Denoise/03089.bmp",
+      "scene": "03089"
+    },
+    {
+      "dataset_index": 39,
+      "task": "denoise_25",
+      "image": "/root/autodl-tmp/data_reduced/Train/Denoise/03551.bmp",
+      "scene": "03551"
+    },
+    {
+      "dataset_index": 46,
+      "task": "denoise_25",
+      "image": "/root/autodl-tmp/data_reduced/Train/Denoise/04142.bmp",
+      "scene": "04142"
+    },
+    {
+      "dataset_index": 54,
+      "task": "denoise_25",
+      "image": "/root/autodl-tmp/data_reduced/Train/Denoise/100098.jpg",
+      "scene": "100098"
+    },
+    {
+      "dataset_index": 56,
+      "task": "denoise_25",
+      "image": "/root/autodl-tmp/data_reduced/Train/Denoise/118031.jpg",
+      "scene": "118031"
+    },
+    {
+      "dataset_index": 67,
+      "task": "denoise_25",
+      "image": "/root/autodl-tmp/data_reduced/Train/Denoise/176035.jpg",
+      "scene": "176035"
+    },
+    {
+      "dataset_index": 68,
+      "task": "denoise_25",
+      "image": "/root/autodl-tmp/data_reduced/Train/Denoise/178054.jpg",
+      "scene": "178054"
+    },
+    {
+      "dataset_index": 69,
+      "task": "denoise_25",
+      "image": "/root/autodl-tmp/data_reduced/Train/Denoise/181018.jpg",
+      "scene": "181018"
+    },
+    {
+      "dataset_index": 71,
+      "task": "denoise_25",
+      "image": "/root/autodl-tmp/data_reduced/Train/Denoise/188063.jpg",
+      "scene": "188063"
+    },
+    {
+      "dataset_index": 81,
+      "task": "denoise_25",
+      "image": "/root/autodl-tmp/data_reduced/Train/Denoise/238025.jpg",
+      "scene": "238025"
+    },
+    {
+      "dataset_index": 87,
+      "task": "denoise_25",
+      "image": "/root/autodl-tmp/data_reduced/Train/Denoise/296028.jpg",
+      "scene": "296028"
+    },
+    {
+      "dataset_index": 88,
+      "task": "denoise_25",
+      "image": "/root/autodl-tmp/data_reduced/Train/Denoise/302003.jpg",
+      "scene": "302003"
+    },
+    {
+      "dataset_index": 94,
+      "task": "denoise_25",
+      "image": "/root/autodl-tmp/data_reduced/Train/Denoise/5096.jpg",
+      "scene": "5096"
+    },
+    {
+      "dataset_index": 95,
+      "task": "denoise_25",
+      "image": "/root/autodl-tmp/data_reduced/Train/Denoise/6046.jpg",
+      "scene": "6046"
+    },
+    {
+      "dataset_index": 120,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part1/0062_0.8_0.16.jpg",
+      "scene": "0062"
+    },
+    {
+      "dataset_index": 121,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part1/0062_0.95_0.06.jpg",
+      "scene": "0062"
+    },
+    {
+      "dataset_index": 122,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part1/0074_0.9_0.06.jpg",
+      "scene": "0074"
+    },
+    {
+      "dataset_index": 123,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part1/0074_1_0.16.jpg",
+      "scene": "0074"
+    },
+    {
+      "dataset_index": 124,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part1/0261_0.9_0.08.jpg",
+      "scene": "0261"
+    },
+    {
+      "dataset_index": 125,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part1/0261_1_0.2.jpg",
+      "scene": "0261"
+    },
+    {
+      "dataset_index": 126,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part1/0389_0.8_0.06.jpg",
+      "scene": "0389"
+    },
+    {
+      "dataset_index": 127,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part1/0389_0.9_0.16.jpg",
+      "scene": "0389"
+    },
+    {
+      "dataset_index": 128,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part1/0458_0.8_0.12.jpg",
+      "scene": "0458"
+    },
+    {
+      "dataset_index": 129,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part1/0458_0.95_0.04.jpg",
+      "scene": "0458"
+    },
+    {
+      "dataset_index": 130,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part1/0486_0.8_0.08.jpg",
+      "scene": "0486"
+    },
+    {
+      "dataset_index": 131,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part1/0486_0.9_0.2.jpg",
+      "scene": "0486"
+    },
+    {
+      "dataset_index": 132,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part1/0589_0.9_0.06.jpg",
+      "scene": "0589"
+    },
+    {
+      "dataset_index": 133,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part1/0589_1_0.16.jpg",
+      "scene": "0589"
+    },
+    {
+      "dataset_index": 134,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part1/0606_0.8_0.2.jpg",
+      "scene": "0606"
+    },
+    {
+      "dataset_index": 135,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part1/0606_0.95_0.08.jpg",
+      "scene": "0606"
+    },
+    {
+      "dataset_index": 136,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part1/0642_0.85_0.08.jpg",
+      "scene": "0642"
+    },
+    {
+      "dataset_index": 137,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part1/0642_0.95_0.2.jpg",
+      "scene": "0642"
+    },
+    {
+      "dataset_index": 138,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part1/0725_0.85_0.16.jpg",
+      "scene": "0725"
+    },
+    {
+      "dataset_index": 139,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part1/0725_1_0.06.jpg",
+      "scene": "0725"
+    },
+    {
+      "dataset_index": 140,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part2/3082_0.85_0.08.jpg",
+      "scene": "3082"
+    },
+    {
+      "dataset_index": 141,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part2/3082_1_0.2.jpg",
+      "scene": "3082"
+    },
+    {
+      "dataset_index": 142,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part2/3083_0.8_0.16.jpg",
+      "scene": "3083"
+    },
+    {
+      "dataset_index": 143,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part2/3083_1_0.06.jpg",
+      "scene": "3083"
+    },
+    {
+      "dataset_index": 144,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part2/3109_0.85_0.2.jpg",
+      "scene": "3109"
+    },
+    {
+      "dataset_index": 145,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part2/3109_0.9_0.08.jpg",
+      "scene": "3109"
+    },
+    {
+      "dataset_index": 146,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part2/3128_0.8_0.06.jpg",
+      "scene": "3128"
+    },
+    {
+      "dataset_index": 147,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part2/3128_0.9_0.16.jpg",
+      "scene": "3128"
+    },
+    {
+      "dataset_index": 148,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part2/3185_0.8_0.04.jpg",
+      "scene": "3185"
+    },
+    {
+      "dataset_index": 149,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part2/3185_0.95_0.12.jpg",
+      "scene": "3185"
+    },
+    {
+      "dataset_index": 150,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part2/3206_0.95_0.08.jpg",
+      "scene": "3206"
+    },
+    {
+      "dataset_index": 151,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part2/3206_0.9_0.2.jpg",
+      "scene": "3206"
+    },
+    {
+      "dataset_index": 152,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part2/3216_0.95_0.04.jpg",
+      "scene": "3216"
+    },
+    {
+      "dataset_index": 153,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part2/3216_1_0.12.jpg",
+      "scene": "3216"
+    },
+    {
+      "dataset_index": 154,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part2/3224_0.8_0.16.jpg",
+      "scene": "3224"
+    },
+    {
+      "dataset_index": 155,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part2/3224_0.95_0.06.jpg",
+      "scene": "3224"
+    },
+    {
+      "dataset_index": 156,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part2/3291_0.85_0.04.jpg",
+      "scene": "3291"
+    },
+    {
+      "dataset_index": 157,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part2/3291_1_0.12.jpg",
+      "scene": "3291"
+    },
+    {
+      "dataset_index": 158,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part2/3300_0.9_0.16.jpg",
+      "scene": "3300"
+    },
+    {
+      "dataset_index": 159,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part2/3300_1_0.06.jpg",
+      "scene": "3300"
+    },
+    {
+      "dataset_index": 160,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part2/3407_0.8_0.16.jpg",
+      "scene": "3407"
+    },
+    {
+      "dataset_index": 161,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part2/3407_0.9_0.06.jpg",
+      "scene": "3407"
+    },
+    {
+      "dataset_index": 162,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part2/3450_0.85_0.06.jpg",
+      "scene": "3450"
+    },
+    {
+      "dataset_index": 163,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part2/3450_0.9_0.16.jpg",
+      "scene": "3450"
+    },
+    {
+      "dataset_index": 164,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part2/3479_0.85_0.12.jpg",
+      "scene": "3479"
+    },
+    {
+      "dataset_index": 165,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part2/3479_0.9_0.04.jpg",
+      "scene": "3479"
+    },
+    {
+      "dataset_index": 166,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part2/3484_0.8_0.06.jpg",
+      "scene": "3484"
+    },
+    {
+      "dataset_index": 167,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part2/3484_0.9_0.2.jpg",
+      "scene": "3484"
+    },
+    {
+      "dataset_index": 168,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part2/3486_0.8_0.06.jpg",
+      "scene": "3486"
+    },
+    {
+      "dataset_index": 169,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part2/3486_0.95_0.16.jpg",
+      "scene": "3486"
+    },
+    {
+      "dataset_index": 170,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part2/3634_0.8_0.08.jpg",
+      "scene": "3634"
+    },
+    {
+      "dataset_index": 171,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part2/3634_0.95_0.2.jpg",
+      "scene": "3634"
+    },
+    {
+      "dataset_index": 172,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part2/3635_0.95_0.04.jpg",
+      "scene": "3635"
+    },
+    {
+      "dataset_index": 173,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part2/3635_0.9_0.12.jpg",
+      "scene": "3635"
+    },
+    {
+      "dataset_index": 174,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part2/3644_0.8_0.2.jpg",
+      "scene": "3644"
+    },
+    {
+      "dataset_index": 175,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part2/3644_0.9_0.08.jpg",
+      "scene": "3644"
+    },
+    {
+      "dataset_index": 176,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part2/3675_0.9_0.04.jpg",
+      "scene": "3675"
+    },
+    {
+      "dataset_index": 177,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part2/3675_1_0.12.jpg",
+      "scene": "3675"
+    },
+    {
+      "dataset_index": 178,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part2/3815_0.85_0.08.jpg",
+      "scene": "3815"
+    },
+    {
+      "dataset_index": 179,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part2/3815_0.9_0.2.jpg",
+      "scene": "3815"
+    },
+    {
+      "dataset_index": 180,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part3/5438_0.85_0.2.jpg",
+      "scene": "5438"
+    },
+    {
+      "dataset_index": 181,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part3/5438_0.95_0.08.jpg",
+      "scene": "5438"
+    },
+    {
+      "dataset_index": 182,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part3/5444_0.8_0.2.jpg",
+      "scene": "5444"
+    },
+    {
+      "dataset_index": 183,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part3/5444_0.9_0.08.jpg",
+      "scene": "5444"
+    },
+    {
+      "dataset_index": 184,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part3/5446_0.85_0.06.jpg",
+      "scene": "5446"
+    },
+    {
+      "dataset_index": 185,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part3/5446_0.9_0.16.jpg",
+      "scene": "5446"
+    },
+    {
+      "dataset_index": 186,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part3/5451_0.9_0.08.jpg",
+      "scene": "5451"
+    },
+    {
+      "dataset_index": 187,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part3/5451_1_0.2.jpg",
+      "scene": "5451"
+    },
+    {
+      "dataset_index": 188,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part3/5503_0.95_0.2.jpg",
+      "scene": "5503"
+    },
+    {
+      "dataset_index": 189,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part3/5503_1_0.08.jpg",
+      "scene": "5503"
+    },
+    {
+      "dataset_index": 190,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part3/5506_0.95_0.2.jpg",
+      "scene": "5506"
+    },
+    {
+      "dataset_index": 191,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part3/5506_1_0.08.jpg",
+      "scene": "5506"
+    },
+    {
+      "dataset_index": 192,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part3/5557_0.85_0.06.jpg",
+      "scene": "5557"
+    },
+    {
+      "dataset_index": 193,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part3/5557_0.95_0.16.jpg",
+      "scene": "5557"
+    },
+    {
+      "dataset_index": 194,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part3/5561_0.85_0.2.jpg",
+      "scene": "5561"
+    },
+    {
+      "dataset_index": 195,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part3/5561_0.95_0.06.jpg",
+      "scene": "5561"
+    },
+    {
+      "dataset_index": 196,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part3/5568_0.85_0.06.jpg",
+      "scene": "5568"
+    },
+    {
+      "dataset_index": 197,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part3/5568_0.9_0.12.jpg",
+      "scene": "5568"
+    },
+    {
+      "dataset_index": 198,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part3/5575_0.8_0.2.jpg",
+      "scene": "5575"
+    },
+    {
+      "dataset_index": 199,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part3/5575_1_0.08.jpg",
+      "scene": "5575"
+    },
+    {
+      "dataset_index": 200,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part3/5584_0.95_0.08.jpg",
+      "scene": "5584"
+    },
+    {
+      "dataset_index": 201,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part3/5584_1_0.2.jpg",
+      "scene": "5584"
+    },
+    {
+      "dataset_index": 202,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part3/5645_0.85_0.06.jpg",
+      "scene": "5645"
+    },
+    {
+      "dataset_index": 203,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part3/5645_1_0.16.jpg",
+      "scene": "5645"
+    },
+    {
+      "dataset_index": 204,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part3/5652_0.85_0.08.jpg",
+      "scene": "5652"
+    },
+    {
+      "dataset_index": 205,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part3/5652_1_0.2.jpg",
+      "scene": "5652"
+    },
+    {
+      "dataset_index": 206,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part3/5682_0.85_0.08.jpg",
+      "scene": "5682"
+    },
+    {
+      "dataset_index": 207,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part3/5682_0.95_0.2.jpg",
+      "scene": "5682"
+    },
+    {
+      "dataset_index": 208,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part3/5707_0.85_0.2.jpg",
+      "scene": "5707"
+    },
+    {
+      "dataset_index": 209,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part3/5707_1_0.08.jpg",
+      "scene": "5707"
+    },
+    {
+      "dataset_index": 210,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part3/5793_0.85_0.16.jpg",
+      "scene": "5793"
+    },
+    {
+      "dataset_index": 211,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part3/5793_1_0.06.jpg",
+      "scene": "5793"
+    },
+    {
+      "dataset_index": 212,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part3/5802_0.95_0.08.jpg",
+      "scene": "5802"
+    },
+    {
+      "dataset_index": 213,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part3/5802_1_0.2.jpg",
+      "scene": "5802"
+    },
+    {
+      "dataset_index": 214,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part3/5804_0.85_0.12.jpg",
+      "scene": "5804"
+    },
+    {
+      "dataset_index": 215,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part3/5804_0.8_0.04.jpg",
+      "scene": "5804"
+    },
+    {
+      "dataset_index": 216,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part3/5834_0.85_0.16.jpg",
+      "scene": "5834"
+    },
+    {
+      "dataset_index": 217,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part3/5834_0.95_0.06.jpg",
+      "scene": "5834"
+    },
+    {
+      "dataset_index": 218,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part3/5853_0.8_0.08.jpg",
+      "scene": "5853"
+    },
+    {
+      "dataset_index": 219,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part3/5853_0.95_0.2.jpg",
+      "scene": "5853"
+    },
+    {
+      "dataset_index": 220,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part3/5860_0.8_0.12.jpg",
+      "scene": "5860"
+    },
+    {
+      "dataset_index": 221,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part3/5860_1_0.04.jpg",
+      "scene": "5860"
+    },
+    {
+      "dataset_index": 222,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part3/5869_0.9_0.04.jpg",
+      "scene": "5869"
+    },
+    {
+      "dataset_index": 223,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part3/5869_1_0.12.jpg",
+      "scene": "5869"
+    },
+    {
+      "dataset_index": 224,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part3/5871_0.8_0.2.jpg",
+      "scene": "5871"
+    },
+    {
+      "dataset_index": 225,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part3/5871_0.95_0.08.jpg",
+      "scene": "5871"
+    },
+    {
+      "dataset_index": 226,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part3/5902_0.95_0.06.jpg",
+      "scene": "5902"
+    },
+    {
+      "dataset_index": 227,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part3/5902_0.9_0.16.jpg",
+      "scene": "5902"
+    },
+    {
+      "dataset_index": 228,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part3/5917_0.9_0.06.jpg",
+      "scene": "5917"
+    },
+    {
+      "dataset_index": 229,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part3/5917_1_0.16.jpg",
+      "scene": "5917"
+    },
+    {
+      "dataset_index": 230,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part3/5923_0.85_0.12.jpg",
+      "scene": "5923"
+    },
+    {
+      "dataset_index": 231,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part3/5923_1_0.04.jpg",
+      "scene": "5923"
+    },
+    {
+      "dataset_index": 232,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part4/6852_0.85_0.12.jpg",
+      "scene": "6852"
+    },
+    {
+      "dataset_index": 233,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part4/6852_1_0.04.jpg",
+      "scene": "6852"
+    },
+    {
+      "dataset_index": 234,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part4/6860_0.95_0.2.jpg",
+      "scene": "6860"
+    },
+    {
+      "dataset_index": 235,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part4/6860_1_0.08.jpg",
+      "scene": "6860"
+    },
+    {
+      "dataset_index": 236,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part4/6962_0.85_0.06.jpg",
+      "scene": "6962"
+    },
+    {
+      "dataset_index": 237,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part4/6962_0.9_0.12.jpg",
+      "scene": "6962"
+    },
+    {
+      "dataset_index": 238,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part4/6998_0.9_0.2.jpg",
+      "scene": "6998"
+    },
+    {
+      "dataset_index": 239,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part4/6998_1_0.08.jpg",
+      "scene": "6998"
+    },
+    {
+      "dataset_index": 240,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part4/7167_0.8_0.06.jpg",
+      "scene": "7167"
+    },
+    {
+      "dataset_index": 241,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part4/7167_0.95_0.16.jpg",
+      "scene": "7167"
+    },
+    {
+      "dataset_index": 242,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part4/7242_0.85_0.12.jpg",
+      "scene": "7242"
+    },
+    {
+      "dataset_index": 243,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part4/7242_0.8_0.04.jpg",
+      "scene": "7242"
+    },
+    {
+      "dataset_index": 244,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part4/7365_0.8_0.08.jpg",
+      "scene": "7365"
+    },
+    {
+      "dataset_index": 245,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part4/7365_0.95_0.2.jpg",
+      "scene": "7365"
+    },
+    {
+      "dataset_index": 246,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part4/7382_0.9_0.08.jpg",
+      "scene": "7382"
+    },
+    {
+      "dataset_index": 247,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part4/7382_1_0.2.jpg",
+      "scene": "7382"
+    },
+    {
+      "dataset_index": 248,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part4/7387_0.85_0.2.jpg",
+      "scene": "7387"
+    },
+    {
+      "dataset_index": 249,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part4/7387_0.8_0.08.jpg",
+      "scene": "7387"
+    },
+    {
+      "dataset_index": 250,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part4/7390_0.95_0.06.jpg",
+      "scene": "7390"
+    },
+    {
+      "dataset_index": 251,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part4/7390_1_0.16.jpg",
+      "scene": "7390"
+    },
+    {
+      "dataset_index": 252,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part4/7460_0.8_0.04.jpg",
+      "scene": "7460"
+    },
+    {
+      "dataset_index": 253,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part4/7460_0.9_0.12.jpg",
+      "scene": "7460"
+    },
+    {
+      "dataset_index": 254,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part4/7497_0.85_0.08.jpg",
+      "scene": "7497"
+    },
+    {
+      "dataset_index": 255,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part4/7497_0.95_0.2.jpg",
+      "scene": "7497"
+    },
+    {
+      "dataset_index": 256,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part4/7552_0.8_0.08.jpg",
+      "scene": "7552"
+    },
+    {
+      "dataset_index": 257,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part4/7552_1_0.2.jpg",
+      "scene": "7552"
+    },
+    {
+      "dataset_index": 258,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part4/7558_0.85_0.12.jpg",
+      "scene": "7558"
+    },
+    {
+      "dataset_index": 259,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part4/7558_0.95_0.04.jpg",
+      "scene": "7558"
+    },
+    {
+      "dataset_index": 260,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part4/7570_0.8_0.08.jpg",
+      "scene": "7570"
+    },
+    {
+      "dataset_index": 261,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part4/7570_0.9_0.2.jpg",
+      "scene": "7570"
+    },
+    {
+      "dataset_index": 262,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part4/7571_0.8_0.06.jpg",
+      "scene": "7571"
+    },
+    {
+      "dataset_index": 263,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part4/7571_0.9_0.16.jpg",
+      "scene": "7571"
+    },
+    {
+      "dataset_index": 264,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part4/7576_0.85_0.06.jpg",
+      "scene": "7576"
+    },
+    {
+      "dataset_index": 265,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part4/7576_0.8_0.2.jpg",
+      "scene": "7576"
+    },
+    {
+      "dataset_index": 266,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part4/7614_0.8_0.16.jpg",
+      "scene": "7614"
+    },
+    {
+      "dataset_index": 267,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part4/7614_0.9_0.04.jpg",
+      "scene": "7614"
+    },
+    {
+      "dataset_index": 268,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part4/7615_0.8_0.12.jpg",
+      "scene": "7615"
+    },
+    {
+      "dataset_index": 269,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part4/7615_0.95_0.04.jpg",
+      "scene": "7615"
+    },
+    {
+      "dataset_index": 270,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part4/7643_0.95_0.2.jpg",
+      "scene": "7643"
+    },
+    {
+      "dataset_index": 271,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part4/7643_0.9_0.08.jpg",
+      "scene": "7643"
+    },
+    {
+      "dataset_index": 272,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part4/7665_0.85_0.2.jpg",
+      "scene": "7665"
+    },
+    {
+      "dataset_index": 273,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part4/7665_0.9_0.08.jpg",
+      "scene": "7665"
+    },
+    {
+      "dataset_index": 274,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part4/7669_0.85_0.2.jpg",
+      "scene": "7669"
+    },
+    {
+      "dataset_index": 275,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part4/7669_0.9_0.08.jpg",
+      "scene": "7669"
+    },
+    {
+      "dataset_index": 276,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part4/7700_0.95_0.04.jpg",
+      "scene": "7700"
+    },
+    {
+      "dataset_index": 277,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part4/7700_1_0.12.jpg",
+      "scene": "7700"
+    },
+    {
+      "dataset_index": 278,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part4/7703_0.9_0.04.jpg",
+      "scene": "7703"
+    },
+    {
+      "dataset_index": 279,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part4/7703_0.9_0.16.jpg",
+      "scene": "7703"
+    },
+    {
+      "dataset_index": 280,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part4/7733_0.9_0.06.jpg",
+      "scene": "7733"
+    },
+    {
+      "dataset_index": 281,
+      "task": "dehaze",
+      "image": "/root/autodl-tmp/data_reduced/Train/Dehaze/synthetic/part4/7733_1_0.16.jpg",
+      "scene": "7733"
+    }
+  ],
+  "optimizer_steps": 0,
+  "intervention_scope": "all three scales; whole term removal, not one-scale causal attribution"
+}

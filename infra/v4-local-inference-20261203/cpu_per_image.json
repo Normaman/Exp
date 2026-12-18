@@ -1,0 +1,72 @@
+[
+  {
+    "dataset_index": 100,
+    "task": "derain",
+    "image": "/root/autodl-tmp/data_reduced/Train/Derain/rainy/rain-115.png",
+    "scene": "115",
+    "mode": "common_base",
+    "psnr": 38.39234161376953,
+    "ssim": 0.9951043128967285,
+    "seconds": 22.795926053076982
+  },
+  {
+    "dataset_index": 100,
+    "task": "derain",
+    "image": "/root/autodl-tmp/data_reduced/Train/Derain/rainy/rain-115.png",
+    "scene": "115",
+    "mode": "native",
+    "psnr": 38.43042755126953,
+    "ssim": 0.9951050877571106,
+    "seconds": 20.62097100354731
+  },
+  {
+    "dataset_index": 100,
+    "task": "derain",
+    "image": "/root/autodl-tmp/data_reduced/Train/Derain/rainy/rain-115.png",
+    "scene": "115",
+    "mode": "off",
+    "psnr": 38.33126449584961,
+    "ssim": 0.9950389862060547,
+    "seconds": 20.195990774780512
+  },
+  {
+    "dataset_index": 100,
+    "task": "derain",
+    "image": "/root/autodl-tmp/data_reduced/Train/Derain/rainy/rain-115.png",
+    "scene": "115",
+    "mode": "fixed_references",
+    "psnr": 38.4262580871582,
+    "ssim": 0.9950465559959412,
+    "seconds": 21.584030197933316
+  },
+  {
+    "dataset_index": 100,
+    "task": "derain",
+    "image": "/root/autodl-tmp/data_reduced/Train/Derain/rainy/rain-115.png",
+    "scene": "115",
+    "mode": "image_shared",
+    "psnr": 38.43878936767578,
+    "ssim": 0.995102047920227,
+    "seconds": 19.80292828567326
+  },
+  {
+    "dataset_index": 100,
+    "task": "derain",
+    "image": "/root/autodl-tmp/data_reduced/Train/Derain/rainy/rain-115.png",
+    "scene": "115",
+    "mode": "shuffle_scores",
+    "psnr": 38.439083099365234,
+    "ssim": 0.9950947165489197,
+    "seconds": 21.212304262444377
+  },
+  {
+    "dataset_index": 100,
+    "task": "derain",
+    "image": "/root/autodl-tmp/data_reduced/Train/Derain/rainy/rain-115.png",
+    "scene": "115",
+    "mode": "identity_values",
+    "psnr": 38.32603073120117,
+    "ssim": 0.9950851798057556,
+    "seconds": 19.673636151477695
+  }
+]

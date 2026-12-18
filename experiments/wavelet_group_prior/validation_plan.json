@@ -1,0 +1,29 @@
+{
+  "design_id": "wavelet-group-prior-v1-20261208",
+  "status": "implemented_cpu_verified_not_formally_trained",
+  "user_selected_run": {"date": "2026-12-08", "arms": ["nonlinear", "group"], "epochs_per_arm": 20, "total_arm_epochs": 40, "tag": "wavelet-group-prior-4090-pair20-v1", "entry": "scripts/run_wavelet_group_prior_pair20_server.sh", "pointwise": "postponed", "launch": "user executes; do not auto-start"},
+  "question": "Can joint coefficient support preserve weak structures beyond simply restoring ordinary nonlinear processing capacity?",
+  "arms": {
+    "pointwise": "Previous conditional scalar shrink; extra CNN stored but frozen and bypassed",
+    "nonlinear": "Ordinary full-width coefficient CNN followed by scalar shrink",
+    "group": "Exact same CNN/trainable shapes as nonlinear; input-adaptive fixed-metric group support replaces scalar shrink"
+  },
+  "not_claimed": ["novelty", "official GroupCDL reproduction", "groups are clean structure", "guaranteed phase preservation", "exact convex proximal mapping", "equal FLOPs", "all three arms equal effective capacity"],
+  "changed_from_previous": ["ordinary nonlinear coefficient restoration capacity", "group energy controls coefficient support instead of averaging values", "all arms restore retained AFEM/Star adapter LR from1e-5 to5e-5"],
+  "held_fixed": ["AFEM best26 source", "three complete Fre replacement boundary", "fixed signed Haar", "same tied dictionary and two feedback updates", "pointwise threshold recipe", "L1 only", "five equal families, sigma25 only", "3072 draws, effective batch8,384 updates per epoch", "equal formal budget per compared arm: selected pair20 uses20epochs; generic entry defaults30; constant LR"],
+  "initialization": "One common priors-OFF fit <=512updates; exact shared float tensors; arm priors then enabled, so initial functions need not match",
+  "optimization": {"backbone_lr": 0.000005, "fre_gains_lr": 0.00001, "carrier_adapter_lr": 0.00005, "new_recovery_lr": 0.00005, "automatic_stop_or_decay": false},
+  "graph": {"offset_axes": [-4,-1,0,1,4], "candidates": 25, "metric": "normalized local structure + normalized level +0.25 log-scale distance", "matching_parameters": 0, "matching_gradient": "stopped", "self_fraction_in_group_energy": 0.5, "global_attention": false},
+  "checks": [
+    {"id": "G0", "question": "Implementation, masks, shared initialization, identity limit, active gradients, native resume?", "status": "passed_cpu", "evidence": "40 new tests;85 with unchanged wavelet_proximal/directional/takeover suites; full-size native carrier BF16 CPU32x40 forward/backward finite"},
+    {"id": "G1", "question": "Does activating each prior create unacceptable initial damage?", "method": "Full fixed-crop holdout before any formal update; compare all three initial states with same source", "status": "not_run"},
+    {"id": "G2", "question": "Does ordinary nonlinear processing alone fix the capacity deficit?", "method": "nonlinear vs pointwise, same corrected optimization/budget", "status": "not_run"},
+    {"id": "G3", "question": "Does group support add value beyond the same nonlinear capacity?", "method": "group vs nonlinear; same trainable tensor shapes/common initialization/data/update budget", "status": "not_run"},
+    {"id": "G4", "question": "Are the actual group relations used beneficially?", "method": "Every5epochs fixed noise/rain probes: identity_groups, uniform_groups, shuffle_groups; not a substitute for formal training ablation", "status": "not_run"},
+    {"id": "G5", "question": "Does grid/detail protection improve without retaining degradation?", "method": "GT-defined keep and affected regions; fixed Rain100L image24/74 original-array ROIs; then public full rain/noise25/LOL metrics", "status": "not_run"},
+    {"id": "G6", "question": "Are fog, blur and lowlight advantages preserved?", "method": "five-task holdout, then common public test protocol; fixed-seed random100 GoPro screening or explicitly requested full611", "status": "not_run"}
+  ],
+  "do_not_confuse": ["Old wavelet_proximal results are not the matched pointwise control because adapter LR changed", "No learned Q/K or raw RGB confidence branch", "Coupled threshold support is not signed value aggregation", "No nonlinear correction is computed during common fitting", "An effective counterfactual is not proof of semantic grouping"],
+  "do_not_add_yet": ["DGUNet-style learned gradient", "extra FFT/gradient losses", "learned dictionary initialization from unrelated StarIR", "expert routing", "a new RGB branch"],
+  "next_action": "User chooses script/arms and launches; no training or server sync performed automatically"
+}

@@ -1,0 +1,20 @@
+{
+  "status": "complete",
+  "source_checkpoint_sha256": "563c39fc5a48ee4f01a4abd41db96bb6ebfed454940f570dc475ec6dcf256f0f",
+  "model_state_sha256": "d9f4fd7a34228db9d87e46a2c4365f7fdc744fc009ef65a8239025176b93a6c7",
+  "optimizer_steps": 0,
+  "original_unchanged": true,
+  "precision_unchanged": true,
+  "source_phase_epoch": 20,
+  "samples": 202,
+  "files": {
+    "model.ckpt": {
+      "sha256": "8e1813df1e33d36616b0dcd7070e92c211b6920a1c3f6354f9bae667535efc64",
+      "bytes": 119478031
+    },
+    "samples.pt": {
+      "sha256": "ffe90fdb2e6f16f7f57094dd5d71e2fac6c5fb3b7cc92135c4e00d9474d931a0",
+      "bytes": 44719209
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "design_id": "wavelet-proximal-v1-20261207",
+  "status": "implemented_not_formally_trained",
+  "hypothesis": "A tied convolutional dictionary with representation-residual feedback and an input-conditioned coefficient prior improves structure-preserving restoration over the same threshold-free coding steps.",
+  "not_claimed": ["literature novelty", "sparsity separates rain from texture", "small fitting error implies restoration gain", "Haar itself removes degradation"],
+  "first_arms": ["no_shrink", "conditional"],
+  "source": "AFEM best26 carrier; exact common threshold-OFF preparation; no new original-continuation arm",
+  "formal_epochs_per_arm": 30,
+  "updates_per_epoch_at_default_draws": 384,
+  "loss": "final RGB L1 only",
+  "tests": [
+    {"id": "T0", "question": "Are adjointness, bounded steps, all active gradients, state markers, shared initialization and native resume correct?", "method": "CPU unit and lifecycle tests", "status": "passed_cpu_checks_only", "evidence": "20 new tests; combined 45 with unchanged directional/takeover tests; full-size native AFEM carrier BF16 CPU forward/backward finite. No GPU memory benchmark, formal fit, or task gain measured."},
+    {"id": "T1", "question": "How much damage does migration and enabling shrinkage cause before training?", "method": "same full five-task fixed-crop holdout for both arms and AFEM source", "status": "not_run"},
+    {"id": "T2", "question": "Does the coefficient prior help beyond the same dictionary and feedback capacity?", "method": "paired no_shrink vs conditional; identical data/update budget; compare five-epoch means and best/last", "status": "not_run"},
+    {"id": "T3", "question": "Does the network use local thresholds and repeated residual feedback?", "method": "fixed noise/rain crops every5epochs; no_shrink, mean_threshold, shuffle_threshold, one_step, no_feedback", "status": "not_run"},
+    {"id": "T4", "question": "Do rain/noise improvements preserve true background structure without increasing degradation residue?", "method": "GT-defined keep/remaining-error regions and fixed public Rain100L images24/74; identical ROI; compare original arrays", "status": "not_run"},
+    {"id": "T5", "question": "Does the finding generalize beyond crop validation?", "method": "public full Rain100L, BSD68 sigma25, LOL; then full SOTS and fixed-seed random100 GoPro screening or explicitly requested full611; final protocol recorded", "status": "not_run"},
+    {"id": "T6", "question": "If T2/T3 positive, is the learned local factor better than input RMS scaling alone?", "method": "future formal arm with learned condition fixed; same source/steps/budget, not just inference shuffling", "status": "not_implemented_deferred"},
+    {"id": "T7", "question": "If mechanism passes, are two updates and three replacement scales justified?", "method": "future one/two/three-step and replacement-scope ablations after evidence; not current new modules", "status": "not_implemented_deferred"}
+  ],
+  "do_not_repeat_as_new": ["shared directional subtraction", "position-adaptive cross-band kernels", "joint Haar attention", "separate intra/cross-band differential transport", "learned lifting alone", "AFEM complete Fre replacement", "reference-selection gating"],
+  "stop_and_reassess_evidence": ["conditional does not beat paired no_shrink", "threshold collapses and interventions are ineffective", "coding error improves while image quality degrades", "structure survives only because degradation also remains", "single-task gain comes with sustained cross-task damage"],
+  "automatic_training_actions": "none; reports only, user decides training/stop/LR"
+}
